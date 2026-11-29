@@ -365,7 +365,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Parsons** | Data Scientist - TS/SCI | VA, Arlington, R188973 | Date unknown | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R188973?s=gh-visa-sponsored-jobs-2027) |
 | **Figma** | Data Scientist, Marketing | San Francisco, CA • New York,... | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-figma-6265726004?s=gh-visa-sponsored-jobs-2027) |
 | **Truveta** | Real World Data Analyst | Seattle, WA | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-truveta-6268596004?s=gh-visa-sponsored-jobs-2027) |
-| **Smartsheet** | Employee Data Analyst (Hybrid Eligible - Costa Rica) | San Jose, CR | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-smartsheet-8399893?s=gh-visa-sponsored-jobs-2027) |
+| **Smartsheet** | Employee Data Analyst (Hybrid Eligible - Costa Rica) | San Jose, CR | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-smartsheet-8399893?s=gh-visa-sponsored-jobs-2027) |
 | **Comcast** | Data Scientist 3, Workforce Planning | PA - Philadelphia | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-comcast-comcast-careers-R447448?s=gh-visa-sponsored-jobs-2027) |
 | **PayPal** | Machine Learning Engineer | San Jose, California, United... | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-paypal-jobs-R0139248?s=gh-visa-sponsored-jobs-2027) |
 | **Snap** | Machine Learning Engineer, Generative ML, Level 4 | Los Angeles California | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-snapchat-snap-H226SWEGML3?s=gh-visa-sponsored-jobs-2027) |
@@ -398,7 +398,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **BMO** | Retail Relationship Banker | Waterford, CA, USA | 6m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bmo-external-R260032126?s=gh-visa-sponsored-jobs-2027) |
+| **BMO** | Retail Relationship Banker | Waterford, CA, USA | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bmo-external-R260032126?s=gh-visa-sponsored-jobs-2027) |
 | **Crane Co.** | Maintenance Technician | Elyria, Ohio | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cranecompany-careers-JR102810?s=gh-visa-sponsored-jobs-2027) |
 | **AutoZone** | Retail Sales Associate – Part Time | Ewing, NJ, United States | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-182353?s=gh-visa-sponsored-jobs-2027) |
 | **AutoZone** | Retail Sales Associate – Part Time | Traverse City, MI, United States | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-182354?s=gh-visa-sponsored-jobs-2027) |
@@ -620,15 +620,15 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CVS Health** | Pharmacy Technician | CA - Vallejo | 6m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1116151?s=gh-visa-sponsored-jobs-2027) |
-| **CVS Health** | Pharmacy Technician | CA - Visalia | 6m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1116203?s=gh-visa-sponsored-jobs-2027) |
-| **CVS Health** | Store Associate | CA - Soledad | 6m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1116243?s=gh-visa-sponsored-jobs-2027) |
-| **Apple** | US - Specialist | United States | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-visa-sponsored-jobs-2027) |
-| **Wells Fargo** | Personal Banker Bilingual Spanish Desired Cooper City FL | COOPER CITY, FL | 16m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-588077?s=gh-visa-sponsored-jobs-2027) |
-| **Caterpillar** | Energy Services Account Manager | Kennett Square, PA | 41m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000401121?s=gh-visa-sponsored-jobs-2027) |
-| **Caterpillar** | Strategy Consultant | Lafayette Indiana | 41m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000406593?s=gh-visa-sponsored-jobs-2027) |
-| **Tyson Foods** | Chopper Opr PR05 (1st Shift) Chick N Quick, Rogers - AR | Chick-N-Quick Plant - Rogers,... | 51m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0499013?s=gh-visa-sponsored-jobs-2027) |
-| **Tyson Foods** | Cobb- Laying House Worker | Grand Meadow Farms - Spavinaw,... | 51m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0498896?s=gh-visa-sponsored-jobs-2027) |
+| **CVS Health** | Pharmacy Technician | CA - Vallejo | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1116151?s=gh-visa-sponsored-jobs-2027) |
+| **CVS Health** | Pharmacy Technician | CA - Visalia | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1116203?s=gh-visa-sponsored-jobs-2027) |
+| **CVS Health** | Store Associate | CA - Soledad | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1116243?s=gh-visa-sponsored-jobs-2027) |
+| **Apple** | US - Specialist | United States | 19m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-visa-sponsored-jobs-2027) |
+| **Wells Fargo** | Personal Banker Bilingual Spanish Desired Cooper City FL | COOPER CITY, FL | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-588077?s=gh-visa-sponsored-jobs-2027) |
+| **Caterpillar** | Energy Services Account Manager | Kennett Square, PA | 48m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000401121?s=gh-visa-sponsored-jobs-2027) |
+| **Caterpillar** | Strategy Consultant | Lafayette Indiana | 48m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000406593?s=gh-visa-sponsored-jobs-2027) |
+| **Tyson Foods** | Chopper Opr PR05 (1st Shift) Chick N Quick, Rogers - AR | Chick-N-Quick Plant - Rogers,... | 58m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0499013?s=gh-visa-sponsored-jobs-2027) |
+| **Tyson Foods** | Cobb- Laying House Worker | Grand Meadow Farms - Spavinaw,... | 58m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0498896?s=gh-visa-sponsored-jobs-2027) |
 | **Cisco** | Account Executive - Portfolio | Birmingham, England | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2030346?s=gh-visa-sponsored-jobs-2027) |
 | **Elevance Health** | Pricing Manager - Federal | MA WOBURN 500 UNICORN PARK DR | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-elevancehealth-ant-JR207498?s=gh-visa-sponsored-jobs-2027) |
 | **Elevance Health** | Business Change Manager - Third Party Risk & GRC | 5 Locations | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-elevancehealth-ant-JR206742?s=gh-visa-sponsored-jobs-2027) |
