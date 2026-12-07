@@ -305,7 +305,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Xometry** | Marketing Analytics Intern | North Bethesda, MD | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-xometry-5317432007?s=gh-visa-sponsored-jobs-2027) |
 | **Parspec** | Machine Learning Engineer - 2 | Hybrid - San Mateo, California | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-parspec-e9838c57-5d46-4b98-a813-242e02c0e66b?s=gh-visa-sponsored-jobs-2027) |
 | **AMD** | AI Research Scientist, Reinforcement Learning (LLM) and Post-Training | Santa Clara, CA, United States | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amd-102726?s=gh-visa-sponsored-jobs-2027) |
-| **Flagship Pioneering** | AI Research Scientist | Cambridge, MA USA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-flagshippioneeringinc-8968702002?s=gh-visa-sponsored-jobs-2027) |
+| **Flagship Pioneering** | AI Research Scientist | Cambridge, MA USA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-flagshippioneeringinc-8968702002?s=gh-visa-sponsored-jobs-2027) |
 | **Docker** | \[CONTRACT\] Part-Time Finance Data Analyst | United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-docker-a5d44ba7-1f43-43cf-bbc3-498c78acdb0a?s=gh-visa-sponsored-jobs-2027) |
 | **JPMorgan Chase** | Party Reference Data Analyst | Newark, DE, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210814342?s=gh-visa-sponsored-jobs-2027) |
 | **Pure Storage** | Data Analyst, Master Data Management, Supply Chain | Santa Clara, California | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-purestorage-8444445?s=gh-visa-sponsored-jobs-2027) |
@@ -620,7 +620,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Apple** | US - Specialist | United States | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-visa-sponsored-jobs-2027) |
+| **Apple** | US - Specialist | United States | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-visa-sponsored-jobs-2027) |
 | **Avride** | Data Quality Analyst- Autonomous Vehicles | Austin, Texas | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-avride-4536841009?s=gh-visa-sponsored-jobs-2027) |
 | **Pfizer** | Gastroenterology Area Business Manager - Great Lakes | United States Indiana | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pfizer-pfizercareers-4965068?s=gh-visa-sponsored-jobs-2027) |
 | **CVS Health** | Case Manager, Registered Nurse - Remote | NC Work from home | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1113853?s=gh-visa-sponsored-jobs-2027) |
