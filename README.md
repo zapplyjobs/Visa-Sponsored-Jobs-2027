@@ -354,7 +354,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **SpaceX** | Analytics Engineer (X) | Palo Alto, CA | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-spacex-8946059002?s=gh-visa-sponsored-jobs-2027) |
 | **Nuro** | Machine Learning Engineer, Sensor Simulation | Mountain View, California ( | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-nuro-8430558?s=gh-visa-sponsored-jobs-2027) |
 | **Eurofins** | Pharmaceutical Data Scientist | Groton, CT | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000164361102?s=gh-visa-sponsored-jobs-2027) |
-| **Microsoft** | Data Scientist II | United States | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/microsoft-200068783?s=gh-visa-sponsored-jobs-2027) |
+| **Microsoft** | Data Scientist II | United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/microsoft-200068783?s=gh-visa-sponsored-jobs-2027) |
 | **Together AI** | GTM Data Analytics Engineer | San Francisco | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-togetherai-5309022007?s=gh-visa-sponsored-jobs-2027) |
 | **Amazon Development Center U.S., Inc.** | Software Development Engineer, AWS Analytics Engineering | Seattle, WA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amazon-0cbc4e56-9698-490f-89a1-9b6b21c2702a?s=gh-visa-sponsored-jobs-2027) |
 | **Amazon Kuiper Manufacturing Enterprises LLC** | Machine Learning Engineer, Leo Intelligence Technologies | Bellevue, WA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amazon-ebc608cd-d06e-4eeb-a8a1-0bc7334bd7b0?s=gh-visa-sponsored-jobs-2027) |
@@ -620,7 +620,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Apple** | US - Specialist | United States | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-visa-sponsored-jobs-2027) |
+| **Apple** | US - Specialist | United States | 29m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-visa-sponsored-jobs-2027) |
 | **TikTok** | Category Management Project Intern (TikTok Shop - US Operation) - 2027 Start | Seattle, Washington | Date unknown | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/tiktok-7715344069258381573?s=gh-visa-sponsored-jobs-2027) |
 | **Microsoft** | Critical Environment Technician Manager | United States | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/microsoft-200070074?s=gh-visa-sponsored-jobs-2027) |
 | **Lucid Motors** | Business Development Manager | Amsterdam, NH | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-lucidmotors-5311719007?s=gh-visa-sponsored-jobs-2027) |
