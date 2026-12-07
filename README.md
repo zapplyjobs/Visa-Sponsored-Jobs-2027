@@ -122,8 +122,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **OpenAI** | Full-Stack Software Engineer, Child Safety Tools & Systems | San Francisco | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-openai-d7dfc19d-e508-4522-91fa-e31c3b612a47?s=gh-visa-sponsored-jobs-2027) |
 | **Coinbase** | Software Engineer | Remote - USA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-coinbase-8443733?s=gh-visa-sponsored-jobs-2027) |
 | **AMD** | FPGA Routing Software Engineer | San Jose, CA, United States | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amd-108303?s=gh-visa-sponsored-jobs-2027) |
-| **AbbVie** | Backend Software Engineer II | North Chicago, IL | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-AbbVie-3743990017239486?s=gh-visa-sponsored-jobs-2027) |
-| **AbbVie** | Associate Front-End Software Engineer II | North Chicago, IL | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-AbbVie-3743990017239446?s=gh-visa-sponsored-jobs-2027) |
+| **AbbVie** | Backend Software Engineer II | North Chicago, IL | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-AbbVie-3743990017239486?s=gh-visa-sponsored-jobs-2027) |
+| **AbbVie** | Associate Front-End Software Engineer II | North Chicago, IL | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-AbbVie-3743990017239446?s=gh-visa-sponsored-jobs-2027) |
 | **AbbVie** | Full-Stack Software Engineer II | Mettawa, IL | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-AbbVie-3743990017239376?s=gh-visa-sponsored-jobs-2027) |
 | **Amazon Web Services, Inc.** | Amazon Dedicated Cloud Engineer, Pyxis | Arlington, VA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amazon-766c975c-ef23-44c8-a60e-75be15743cd9?s=gh-visa-sponsored-jobs-2027) |
 | **Twitch Interactive, Inc.** | Software Engineering Intern | San Francisco, CA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amazon-09714983-0330-4c61-ad4a-e756cc5c857c?s=gh-visa-sponsored-jobs-2027) |
@@ -620,8 +620,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Apple** | US - Specialist | United States | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-visa-sponsored-jobs-2027) |
-| **Pfizer** | Gastroenterology Area Business Manager - Great Lakes | United States Indiana | 28m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pfizer-pfizercareers-4965068?s=gh-visa-sponsored-jobs-2027) |
+| **Apple** | US - Specialist | United States | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-visa-sponsored-jobs-2027) |
+| **Pfizer** | Gastroenterology Area Business Manager - Great Lakes | United States Indiana | 35m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pfizer-pfizercareers-4965068?s=gh-visa-sponsored-jobs-2027) |
 | **Avride** | Data Quality Analyst- Autonomous Vehicles | Austin, Texas | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-avride-4536841009?s=gh-visa-sponsored-jobs-2027) |
 | **CVS Health** | Case Manager, Registered Nurse - Remote | NC Work from home | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1113853?s=gh-visa-sponsored-jobs-2027) |
 | **CVS Health** | Case Manager, Registered Nurse - Remote | NC Work from home | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1113812?s=gh-visa-sponsored-jobs-2027) |
