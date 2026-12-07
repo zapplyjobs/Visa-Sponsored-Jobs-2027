@@ -65,9 +65,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **JPMorgan Chase** | Software Engineer III - Fullstack(Java/AWS/React) | Palo Alto, CA, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210812266?s=gh-visa-sponsored-jobs-2027) |
-| **JPMorgan Chase** | Software Engineer III - Fullstack(Java/AWS/React) | Palo Alto, CA, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210812274?s=gh-visa-sponsored-jobs-2027) |
-| **JPMorgan Chase** | Software Engineer III - Fullstack( Java/React/Python) | Palo Alto, CA, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210812516?s=gh-visa-sponsored-jobs-2027) |
+| **JPMorgan Chase** | Software Engineer III - Fullstack(Java/AWS/React) | Palo Alto, CA, United States | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210812266?s=gh-visa-sponsored-jobs-2027) |
+| **JPMorgan Chase** | Software Engineer III - Fullstack(Java/AWS/React) | Palo Alto, CA, United States | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210812274?s=gh-visa-sponsored-jobs-2027) |
+| **JPMorgan Chase** | Software Engineer III - Fullstack( Java/React/Python) | Palo Alto, CA, United States | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210812516?s=gh-visa-sponsored-jobs-2027) |
 | **Trace3** | Cloud / Transformation | United States | Date unknown | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-trace3-596213?s=gh-visa-sponsored-jobs-2027) |
 | **Trace3** | DevOps | United States | Date unknown | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-trace3-596239?s=gh-visa-sponsored-jobs-2027) |
 | **Trace3** | Security | United States | Date unknown | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-trace3-596226?s=gh-visa-sponsored-jobs-2027) |
@@ -287,7 +287,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Amazon Development Center U.S., Inc.** | Software Development Engineer, AWS Analytics Engineering | Seattle, WA | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amazon-0f40ff7b-1893-48af-b5eb-ff795b82c3dc?s=gh-visa-sponsored-jobs-2027) |
+| **Amazon Development Center U.S., Inc.** | Software Development Engineer, AWS Analytics Engineering | Seattle, WA | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amazon-0f40ff7b-1893-48af-b5eb-ff795b82c3dc?s=gh-visa-sponsored-jobs-2027) |
 | **Trace3** | Data & Analytics | United States | Date unknown | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-trace3-596230?s=gh-visa-sponsored-jobs-2027) |
 | **TikTok** | Machine Learning Engineer, Recommendation, Alliance E-Commerce | Seattle, Washington | Date unknown | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/tiktok-7346326177919650098?s=gh-visa-sponsored-jobs-2027) |
 | **TikTok** | Machine Learning Engineer (Business Governance) - TikTok Trust and Safety | San Jose, California | Date unknown | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/tiktok-7639120600807508277?s=gh-visa-sponsored-jobs-2027) |
@@ -398,9 +398,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **AutoZone** | Retail Sales Associate – Part Time | Sulphur Springs, TX, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-185367?s=gh-visa-sponsored-jobs-2027) |
-| **AutoZone** | Retail Sales Associate – Full Time | Layton, UT, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-185371?s=gh-visa-sponsored-jobs-2027) |
-| **AutoZone** | Retail Sales Associate – Part Time | Reno, NV, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-185375?s=gh-visa-sponsored-jobs-2027) |
+| **AutoZone** | Retail Sales Associate – Part Time | Sulphur Springs, TX, United States | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-185367?s=gh-visa-sponsored-jobs-2027) |
+| **AutoZone** | Retail Sales Associate – Full Time | Layton, UT, United States | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-185371?s=gh-visa-sponsored-jobs-2027) |
+| **AutoZone** | Retail Sales Associate – Part Time | Reno, NV, United States | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-185375?s=gh-visa-sponsored-jobs-2027) |
 | **PDT Partners** | Applied ML Scientist | New York, NY | Date unknown | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-pdtpartners-1473516?s=gh-visa-sponsored-jobs-2027) |
 | **TikTok** | AI Agent Research Engineer Project Intern (TikTok Generalized Arch) - 2027 Start (PhD) | San Jose, California | Date unknown | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/tiktok-7712474642816764213?s=gh-visa-sponsored-jobs-2027) |
 | **TikTok** | Research Engineer Intern (Agentic Systems & AI Infrastructure - TikTok-Generalized Arch) - 2027... | San Jose, California | Date unknown | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/tiktok-7667935568626043141?s=gh-visa-sponsored-jobs-2027) |
@@ -509,7 +509,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **JPMorgan Chase** | Financial Operations Analyst - Associate | Tempe, AZ, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210811669?s=gh-visa-sponsored-jobs-2027) |
+| **JPMorgan Chase** | Financial Operations Analyst - Associate | Tempe, AZ, United States | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210811669?s=gh-visa-sponsored-jobs-2027) |
 | **TikTok** | Gaming Event and Content Operations Project Intern (TikTok Product-Gaming) - 2027 Start | Los Angeles, California | Date unknown | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/tiktok-7709394450330339589?s=gh-visa-sponsored-jobs-2027) |
 | **TikTok** | TikTok Local Services - Merchant & Listings Governance Program Manager | Los Angeles, California | Date unknown | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/tiktok-7626137712793569589?s=gh-visa-sponsored-jobs-2027) |
 | **TikTok** | Platform User Operations Specialist Project Intern (TikTok-Platform Responsibility-User Feedback... | San Jose, California | Date unknown | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/tiktok-7706845403284801797?s=gh-visa-sponsored-jobs-2027) |
@@ -602,8 +602,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Fivetran** | Customer Success Manager (Denver) | Denver, Colorado, United... | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-fivetran-8220686003?s=gh-visa-sponsored-jobs-2027) |
 | **Plaid** | Integrations Operations Engineer | San Francisco | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-plaid-7afacfa6-14ac-4c37-ab68-461accd29d07?s=gh-visa-sponsored-jobs-2027) |
 | **Robinhood** | Corporate Treasury Operations Intern (Summer 2027) | New York, NY | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-robinhood-8417835?s=gh-visa-sponsored-jobs-2027) |
-| **Intuitive** | Service Operations Technician 2- Swing | Peachtree Corners, GA | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Intuitive-744000164471749?s=gh-visa-sponsored-jobs-2027) |
-| **Intuitive** | Service Operations Technician 2- Swing | Peachtree Corners, GA | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Intuitive-744000164470649?s=gh-visa-sponsored-jobs-2027) |
+| **Intuitive** | Service Operations Technician 2- Swing | Peachtree Corners, GA | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Intuitive-744000164471749?s=gh-visa-sponsored-jobs-2027) |
+| **Intuitive** | Service Operations Technician 2- Swing | Peachtree Corners, GA | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Intuitive-744000164470649?s=gh-visa-sponsored-jobs-2027) |
 | **Intuitive** | Service Operations Technician 3- Swing | Peachtree Corners, GA | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Intuitive-744000164466559?s=gh-visa-sponsored-jobs-2027) |
 | **NVIDIA** | Business Operations Innovation Intern, Software and Services Operations – 2027 | US, CA, Santa Clara | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2029794?s=gh-visa-sponsored-jobs-2027) |
 | **ALTEN Technology** | Fleet Support Engineer - L3 Advanced Hardware | Foster City | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-altentechnologyusa-5311864007?s=gh-visa-sponsored-jobs-2027) |
@@ -620,25 +620,25 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Apple** | US - Specialist | United States | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-visa-sponsored-jobs-2027) |
-| **Shield AI** | Engineer I, Software Integration - New Grad - 6214 | Arlington, VA, US | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-shield-bffebf59-65b7-4f4f-805e-a9cdf0d2b252?s=gh-visa-sponsored-jobs-2027) |
-| **Pfizer** | Gastroenterology Area Business Manager - Great Lakes | United States Indiana | 53m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pfizer-pfizercareers-4965068?s=gh-visa-sponsored-jobs-2027) |
-| **CVS Health** | Case Manager, Registered Nurse - Remote | NC Work from home | 54m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1113853?s=gh-visa-sponsored-jobs-2027) |
-| **CVS Health** | Case Manager, Registered Nurse - Remote | NC Work from home | 54m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1113812?s=gh-visa-sponsored-jobs-2027) |
+| **Apple** | US - Specialist | United States | 20m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-visa-sponsored-jobs-2027) |
+| **Shield AI** | Engineer I, Software Integration - New Grad - 6214 | Arlington, VA, US | 43m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-shield-bffebf59-65b7-4f4f-805e-a9cdf0d2b252?s=gh-visa-sponsored-jobs-2027) |
+| **Pfizer** | Gastroenterology Area Business Manager - Great Lakes | United States Indiana | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pfizer-pfizercareers-4965068?s=gh-visa-sponsored-jobs-2027) |
+| **CVS Health** | Case Manager, Registered Nurse - Remote | NC Work from home | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1113853?s=gh-visa-sponsored-jobs-2027) |
+| **CVS Health** | Case Manager, Registered Nurse - Remote | NC Work from home | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1113812?s=gh-visa-sponsored-jobs-2027) |
 | **Avride** | Data Quality Analyst- Autonomous Vehicles | Austin, Texas | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-avride-4536841009?s=gh-visa-sponsored-jobs-2027) |
-| **JPMorgan Chase** | Site Reliability Engineer III | Chicago, IL, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210805277?s=gh-visa-sponsored-jobs-2027) |
-| **JPMorgan Chase** | Relationship Banker - Third Ave and 51st St  - New York, NY | New York, NY, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210814466?s=gh-visa-sponsored-jobs-2027) |
-| **General Atomics** | Customer Account Representative | Fort Madison, Iowa | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/brassring-general-atomics-5240331?s=gh-visa-sponsored-jobs-2027) |
-| **Sherwin-Williams** | Multi-Location Branch Customer Service Specialist | Avon, OH, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-sherwin-williams-2628767?s=gh-visa-sponsored-jobs-2027) |
-| **Kroger** | Online Grocery Pick-Up Clerk | Orange, TX, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-240771?s=gh-visa-sponsored-jobs-2027) |
-| **Kroger** | Produce Clerk | Sulphur, LA, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-247686?s=gh-visa-sponsored-jobs-2027) |
-| **Kroger** | MEAT/WRAPPER | Eugene, OR, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-253263?s=gh-visa-sponsored-jobs-2027) |
-| **AutoZone** | Part Sales Manager – Full Time | Hyattsville, MD, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-185365?s=gh-visa-sponsored-jobs-2027) |
-| **AutoZone** | Commercial Driver – Full Time | Hereford, TX, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-185364?s=gh-visa-sponsored-jobs-2027) |
-| **AutoZone** | Commercial Driver – Part Time | Rochester, NY, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-185363?s=gh-visa-sponsored-jobs-2027) |
-| **Albertsons** | Fresh Cut Produce Clerk | Pecos, TX, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-albertsons-800628?s=gh-visa-sponsored-jobs-2027) |
-| **Albertsons** | Meat - Seafood Clerk | Bel Air, MD, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-albertsons-800809?s=gh-visa-sponsored-jobs-2027) |
-| **Albertsons** | Front End Entry Level | Laguna Niguel, CA, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-albertsons-800812?s=gh-visa-sponsored-jobs-2027) |
+| **JPMorgan Chase** | Site Reliability Engineer III | Chicago, IL, United States | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210805277?s=gh-visa-sponsored-jobs-2027) |
+| **JPMorgan Chase** | Relationship Banker - Third Ave and 51st St  - New York, NY | New York, NY, United States | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210814466?s=gh-visa-sponsored-jobs-2027) |
+| **General Atomics** | Customer Account Representative | Fort Madison, Iowa | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/brassring-general-atomics-5240331?s=gh-visa-sponsored-jobs-2027) |
+| **Sherwin-Williams** | Multi-Location Branch Customer Service Specialist | Avon, OH, United States | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-sherwin-williams-2628767?s=gh-visa-sponsored-jobs-2027) |
+| **Kroger** | Online Grocery Pick-Up Clerk | Orange, TX, United States | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-240771?s=gh-visa-sponsored-jobs-2027) |
+| **Kroger** | Produce Clerk | Sulphur, LA, United States | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-247686?s=gh-visa-sponsored-jobs-2027) |
+| **Kroger** | MEAT/WRAPPER | Eugene, OR, United States | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-253263?s=gh-visa-sponsored-jobs-2027) |
+| **AutoZone** | Part Sales Manager – Full Time | Hyattsville, MD, United States | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-185365?s=gh-visa-sponsored-jobs-2027) |
+| **AutoZone** | Commercial Driver – Full Time | Hereford, TX, United States | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-185364?s=gh-visa-sponsored-jobs-2027) |
+| **AutoZone** | Commercial Driver – Part Time | Rochester, NY, United States | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-185363?s=gh-visa-sponsored-jobs-2027) |
+| **Albertsons** | Fresh Cut Produce Clerk | Pecos, TX, United States | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-albertsons-800628?s=gh-visa-sponsored-jobs-2027) |
+| **Albertsons** | Meat - Seafood Clerk | Bel Air, MD, United States | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-albertsons-800809?s=gh-visa-sponsored-jobs-2027) |
+| **Albertsons** | Front End Entry Level | Laguna Niguel, CA, United States | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-albertsons-800812?s=gh-visa-sponsored-jobs-2027) |
 | **Apple** | System Product Design Engineer - Interconnect | Cupertino | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-200698087?s=gh-visa-sponsored-jobs-2027) |
 | **Tower Research Capital** | Quantitative Trader / Researcher - US | New York, Chicago, Charleston,... | Date unknown | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-towerresearchcapital-16635?s=gh-visa-sponsored-jobs-2027) |
 | **TikTok** | NA Regional & Product Policy Project - Project Intern (Global Monetization Product and... | Austin, Texas | Date unknown | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/tiktok-7702467752497596677?s=gh-visa-sponsored-jobs-2027) |
