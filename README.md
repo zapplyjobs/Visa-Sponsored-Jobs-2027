@@ -16,8 +16,8 @@
 <p align="center">🛂 Jobs at US companies that sponsor visas, with H-1B sponsorship track records and positive visa signals. The board refreshes automatically as new sponsors post.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Visa%20Sponsored%20Jobs-20395-3FB950?style=flat&logo=briefcase" height="30" alt="Visa Sponsored Jobs">
-  <img src="https://img.shields.io/badge/Software%20Engineering-2291-2F81F7?style=flat&logo=briefcase" height="30" alt="Software Engineering">
+  <img src="https://img.shields.io/badge/Visa%20Sponsored%20Jobs-20468-3FB950?style=flat&logo=briefcase" height="30" alt="Visa Sponsored Jobs">
+  <img src="https://img.shields.io/badge/Software%20Engineering-2292-2F81F7?style=flat&logo=briefcase" height="30" alt="Software Engineering">
   <img src="https://img.shields.io/badge/Companies-389-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -400,7 +400,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 |---------|------|----------|--------|----------|
 | **AutoZone** | Retail Sales Associate – Part Time | Marathon, FL, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-168634?s=gh-visa-sponsored-jobs-2027) |
 | **AutoZone** | Retail Sales Associate – Part Time | Sulphur Springs, TX, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-185367?s=gh-visa-sponsored-jobs-2027) |
-| **AutoZone** | Retail Sales Associate – Part Time | Caledonia, MI, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-173827?s=gh-visa-sponsored-jobs-2027) |
+| **AutoZone** | Retail Sales Associate – Full Time | Layton, UT, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-185371?s=gh-visa-sponsored-jobs-2027) |
 | **PDT Partners** | Applied ML Scientist | New York, NY | Date unknown | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-pdtpartners-1473516?s=gh-visa-sponsored-jobs-2027) |
 | **TikTok** | AI Agent Research Engineer Project Intern (TikTok Generalized Arch) - 2027 Start (PhD) | San Jose, California | Date unknown | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/tiktok-7712474642816764213?s=gh-visa-sponsored-jobs-2027) |
 | **TikTok** | Research Engineer Intern (Agentic Systems & AI Infrastructure - TikTok-Generalized Arch) - 2027... | San Jose, California | Date unknown | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/tiktok-7667935568626043141?s=gh-visa-sponsored-jobs-2027) |
@@ -620,11 +620,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Pfizer** | Gastroenterology Area Business Manager - Great Lakes | United States Indiana | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pfizer-pfizercareers-4965068?s=gh-visa-sponsored-jobs-2027) |
-| **CVS Health** | Case Manager, Registered Nurse - Remote | NC Work from home | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1113853?s=gh-visa-sponsored-jobs-2027) |
-| **CVS Health** | Case Manager, Registered Nurse - Remote | NC Work from home | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1113812?s=gh-visa-sponsored-jobs-2027) |
-| **Apple** | US - Specialist | United States | 18m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-visa-sponsored-jobs-2027) |
-| **Avride** | Data Quality Analyst- Autonomous Vehicles | Austin, Texas | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-avride-4536841009?s=gh-visa-sponsored-jobs-2027) |
+| **Apple** | US - Specialist | United States | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-visa-sponsored-jobs-2027) |
+| **Pfizer** | Gastroenterology Area Business Manager - Great Lakes | United States Indiana | 16m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pfizer-pfizercareers-4965068?s=gh-visa-sponsored-jobs-2027) |
+| **CVS Health** | Case Manager, Registered Nurse - Remote | NC Work from home | 17m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1113853?s=gh-visa-sponsored-jobs-2027) |
+| **CVS Health** | Case Manager, Registered Nurse - Remote | NC Work from home | 17m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1113812?s=gh-visa-sponsored-jobs-2027) |
+| **Avride** | Data Quality Analyst- Autonomous Vehicles | Austin, Texas | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-avride-4536841009?s=gh-visa-sponsored-jobs-2027) |
 | **JPMorgan Chase** | Site Reliability Engineer III | Chicago, IL, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210805277?s=gh-visa-sponsored-jobs-2027) |
 | **JPMorgan Chase** | Relationship Banker - Third Ave and 51st St  - New York, NY | New York, NY, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210814466?s=gh-visa-sponsored-jobs-2027) |
 | **Kroger** | Online Grocery Pick-Up Clerk | Orange, TX, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-240771?s=gh-visa-sponsored-jobs-2027) |
@@ -680,6 +680,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **SpaceX** | Data Center Hardware Technician | Starbase, TX | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-spacex-8973672002?s=gh-visa-sponsored-jobs-2027) |
 | **SpaceX** | Automation & Controls Engineer, Starship Launch Pad | Cape Canaveral, FL | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-spacex-8958788002?s=gh-visa-sponsored-jobs-2027) |
 | **Eurofins** | Quality Manager | Lancaster, PA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000165384659?s=gh-visa-sponsored-jobs-2027) |
+| **Becton Dickinson** | Associate Quality Engineer | USA NE - Columbus | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bdx-external-career-site-usa-R-560264?s=gh-visa-sponsored-jobs-2027) |
+| **Becton Dickinson** | Supplier Quality Engineer | USA NE - Columbus | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bdx-external-career-site-usa-R-561208?s=gh-visa-sponsored-jobs-2027) |
 | **Booz Allen Hamilton** | Incident Response Analyst | McLean, VA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0254800?s=gh-visa-sponsored-jobs-2027) |
 | **Booz Allen Hamilton** | Agentic Forward Deployed Engineer | McLean, VA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0254189?s=gh-visa-sponsored-jobs-2027) |
 | **Booz Allen Hamilton** | Incident Response Analyst | McLean, VA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0254818?s=gh-visa-sponsored-jobs-2027) |
@@ -698,8 +700,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **DriveTime** | Automotive Technician | 10725 Telegraph Rd Taylor, MI 48180 | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-drivetime-drivetime-R16610?s=gh-visa-sponsored-jobs-2027) |
 | **Tencent** | Large Model Algorithm Researcher Intern | California-Palo Alto | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tencent-tencent-careers-R108458?s=gh-visa-sponsored-jobs-2027) |
 | **Leidos** | Linux System Administrator | Alexandria, VA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00198497?s=gh-visa-sponsored-jobs-2027) |
-| **Becton Dickinson** | Associate Quality Engineer | USA NE - Columbus | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bdx-external-career-site-usa-R-560264?s=gh-visa-sponsored-jobs-2027) |
-| **Becton Dickinson** | Supplier Quality Engineer | USA NE - Columbus | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bdx-external-career-site-usa-R-561208?s=gh-visa-sponsored-jobs-2027) |
 | **T-Mobile** | Mobile Associate -- 10K Relocation or Sign on | Honolulu, Hawaii | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tmobile-external-REQ375690?s=gh-visa-sponsored-jobs-2027) |
 | **T-Mobile** | Account Executive, Business Sales-Central IL | Remote, Illinois | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tmobile-external-REQ385060?s=gh-visa-sponsored-jobs-2027) |
 | **T-Mobile** | Expert, GOV Sales Development | Las Vegas, Nevada | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tmobile-external-REQ385193?s=gh-visa-sponsored-jobs-2027) |
@@ -806,7 +806,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 20395 current opportunities from 389 companies**
+**🎯 20468 current opportunities from 389 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
