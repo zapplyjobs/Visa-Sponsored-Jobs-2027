@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Snowflake** | Software Engineer - Cortex Tools | CA-Menlo Park | 51m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-snowflake-c777f6ca-09f5-477c-80d9-39d5e677de83?s=gh-visa-sponsored-jobs-2027) |
+| **Snowflake** | Software Engineer - Cortex Tools | CA-Menlo Park | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-snowflake-c777f6ca-09f5-477c-80d9-39d5e677de83?s=gh-visa-sponsored-jobs-2027) |
 | **DataCamp** | Curriculum Manager - Software Engineering | United States | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-datacamp-8457077?s=gh-visa-sponsored-jobs-2027) |
 | **Base Power** | Software Engineer, Backend - Distributed Compute | Austin, TX | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-base-power-5ea771cb-099f-40e7-a73f-a813494dc037?s=gh-visa-sponsored-jobs-2027) |
 | **Google** | Software Engineer III, AI/ML, Shopping on Gemini Personalization | United States | Date unknown | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/google-89239328634348230?s=gh-visa-sponsored-jobs-2027) |
@@ -176,9 +176,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Becton Dickinson** | Validation Technician | USA NE - Columbus | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bdx-external-career-site-usa-R-561885?s=gh-visa-sponsored-jobs-2027) |
-| **AMD** | Performance Validation Engineer | Austin, TX, United States | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amd-107776?s=gh-visa-sponsored-jobs-2027) |
-| **Muon Space** | Harness Designer - Electrical | San Jose, CA | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-muonspace-5318024007?s=gh-visa-sponsored-jobs-2027) |
+| **Becton Dickinson** | Validation Technician | USA NE - Columbus | 33m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bdx-external-career-site-usa-R-561885?s=gh-visa-sponsored-jobs-2027) |
+| **AMD** | Performance Validation Engineer | Austin, TX, United States | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amd-107776?s=gh-visa-sponsored-jobs-2027) |
+| **Muon Space** | Harness Designer - Electrical | San Jose, CA | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-muonspace-5318024007?s=gh-visa-sponsored-jobs-2027) |
 | **Vertiv** | ERS-NETA Electrical Testing Technician - Houston, TX | Houston, TX, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-vertiv-20290653?s=gh-visa-sponsored-jobs-2027) |
 | **Vertiv** | ERS-NETA Electrical Testing Technician - Houston, TX | Houston, TX, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-vertiv-20290654?s=gh-visa-sponsored-jobs-2027) |
 | **Cisco** | ASIC Optical Hardware Systems Test Engineer | San Jose, California | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-cisco-2025656?s=gh-visa-sponsored-jobs-2027) |
@@ -352,7 +352,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Spotify** | 2027 Summer Internship, Research Scientist - PhD, Personalization (New York City) | New York, NY | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/lever-spotify-47c5651e-c37c-4bcd-bee5-2a1e701b0c94?s=gh-visa-sponsored-jobs-2027) |
 | **SpaceX** | Analytics Engineer (X) | Palo Alto, CA | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-spacex-8946059002?s=gh-visa-sponsored-jobs-2027) |
 | **Nuro** | Machine Learning Engineer, Sensor Simulation | Mountain View, California ( | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-nuro-8430558?s=gh-visa-sponsored-jobs-2027) |
-| **Eurofins** | Pharmaceutical Data Scientist | Groton, CT | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000164361102?s=gh-visa-sponsored-jobs-2027) |
+| **Eurofins** | Pharmaceutical Data Scientist | Groton, CT | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000164361102?s=gh-visa-sponsored-jobs-2027) |
 | **Microsoft** | Data Scientist II | United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/microsoft-200068783?s=gh-visa-sponsored-jobs-2027) |
 | **Together AI** | GTM Data Analytics Engineer | San Francisco | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-togetherai-5309022007?s=gh-visa-sponsored-jobs-2027) |
 | **Amazon Development Center U.S., Inc.** | Software Development Engineer, AWS Analytics Engineering | Seattle, WA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amazon-0cbc4e56-9698-490f-89a1-9b6b21c2702a?s=gh-visa-sponsored-jobs-2027) |
@@ -620,9 +620,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Dow Jones** | Price Reporter - US Refined Products Markets | Houston | 7m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-dowjones-dow-jones-career-Job_Req_56541?s=gh-visa-sponsored-jobs-2027) |
-| **Apple** | US - Specialist | United States | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-visa-sponsored-jobs-2027) |
-| **MongoDB** | Associate Solutions Architect | Austin | 58m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-mongodb-8443438?s=gh-visa-sponsored-jobs-2027) |
+| **Dow Jones** | Price Reporter - US Refined Products Markets | Houston | 18m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-dowjones-dow-jones-career-Job_Req_56541?s=gh-visa-sponsored-jobs-2027) |
+| **Apple** | US - Specialist | United States | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-visa-sponsored-jobs-2027) |
+| **MongoDB** | Associate Solutions Architect | Austin | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-mongodb-8443438?s=gh-visa-sponsored-jobs-2027) |
 | **Oscar Health** | Associate, Risk Adjustment Auditor-1 | Remote (New York) | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-oscar-8447030?s=gh-visa-sponsored-jobs-2027) |
 | **AMD** | Design Verification Engineer  - HBM | Boxborough, MA, United States | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amd-108369?s=gh-visa-sponsored-jobs-2027) |
 | **Astronomer** | Renewals Manager | Remote (United States) | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-astronomer-5ef1f81f-ab4a-4268-9886-f8f9afe2f289?s=gh-visa-sponsored-jobs-2027) |
@@ -633,12 +633,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Apple** | US-Pro | The Mall of New Hampshire | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-200698163?s=gh-visa-sponsored-jobs-2027) |
 | **Microsoft** | Deal Manager | United States | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/microsoft-200069417?s=gh-visa-sponsored-jobs-2027) |
 | **Olsson** | Entry-Level Land Surveyor | Oklahoma City, OK | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-olsson-5503793008?s=gh-visa-sponsored-jobs-2027) |
-| **OpenAI** | Controls Engineer, Power Generation & Microgrid | Remote | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-openai-13aea5c2-b971-48a7-8e8a-c105afd6c2ef?s=gh-visa-sponsored-jobs-2027) |
+| **OpenAI** | Controls Engineer, Power Generation & Microgrid | Remote | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-openai-13aea5c2-b971-48a7-8e8a-c105afd6c2ef?s=gh-visa-sponsored-jobs-2027) |
 | **Microsoft** | Services Contract Manager | United States | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/microsoft-200069884?s=gh-visa-sponsored-jobs-2027) |
 | **Microsoft** | Legal Counsel | United States | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/microsoft-200069867?s=gh-visa-sponsored-jobs-2027) |
 | **Anthropic** | Product Engineer, Finetuning | New York City, NY | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-anthropic-5503755008?s=gh-visa-sponsored-jobs-2027) |
 | **Redwood Materials** | Development Engineering Technician | Carson City, NV | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-redwoodmaterials-6280098004?s=gh-visa-sponsored-jobs-2027) |
-| **Muon Space** | RF Engineer II | San Jose, CA | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-muonspace-5318040007?s=gh-visa-sponsored-jobs-2027) |
+| **Muon Space** | RF Engineer II | San Jose, CA | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-muonspace-5318040007?s=gh-visa-sponsored-jobs-2027) |
 | **TikTok** | Category Management Project Intern (TikTok Shop - US Operation) - 2027 Start | Seattle, Washington | Date unknown | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/tiktok-7715344069258381573?s=gh-visa-sponsored-jobs-2027) |
 | **TikTok** | Recruiting Coordinator - Global E-Commerce - San Jose (Third-Party Associate) | San Jose, California | Date unknown | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/tiktok-7715174057710635269?s=gh-visa-sponsored-jobs-2027) |
 | **AMD** | Talent Acquisition Executive Interview Scheduler – Contract | Austin, TX, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amd-107910?s=gh-visa-sponsored-jobs-2027) |
