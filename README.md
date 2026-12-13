@@ -16,8 +16,8 @@
 <p align="center">🛂 Jobs at US companies that sponsor visas, with H-1B sponsorship track records and positive visa signals. The board refreshes automatically as new sponsors post.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Visa%20Sponsored%20Jobs-52042-3FB950?style=flat&logo=briefcase" height="30" alt="Visa Sponsored Jobs">
-  <img src="https://img.shields.io/badge/AI%20%2F%20ML-5806-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
+  <img src="https://img.shields.io/badge/Visa%20Sponsored%20Jobs-52084-3FB950?style=flat&logo=briefcase" height="30" alt="Visa Sponsored Jobs">
+  <img src="https://img.shields.io/badge/AI%20%2F%20ML-5844-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
   <img src="https://img.shields.io/badge/Companies-597-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -135,6 +135,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Experian** | Software Engineer | UNITED STATES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Experian-744000166670489?s=gh-visa-sponsored-jobs-2027) |
 | **Google** | Technical Program Manager, Chip Development Infrastructure and Security | United States | First seen 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/google-127387314056766150?s=gh-visa-sponsored-jobs-2027) |
 | **Bandwidth** | Software Engineer (Developer Relations, SI Integrations) | Raleigh, NC | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-bandwidth-8448193?s=gh-visa-sponsored-jobs-2027) |
+| **Snap** | Software Engineer, Specs Full Stack, Level 5 | Bellevue Washington | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-snapchat-snap-R0047769?s=gh-visa-sponsored-jobs-2027) |
+| **Snap** | Software Engineer, Specs Full Stack, Level 5 | Bellevue Washington | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-snapchat-snap-R0047767?s=gh-visa-sponsored-jobs-2027) |
+| **Snap** | Software Engineer, Augmented Reality, Level 3 | Los Angeles California | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-snapchat-snap-R0047766?s=gh-visa-sponsored-jobs-2027) |
+| **Salesforce** | Software Engineer | California - San Francisco | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR371805?s=gh-visa-sponsored-jobs-2027) |
 | **Workday Inc** | P2 SRE and Platform Engineer - Sana Search (US Federal) | USA, CA, Pleasanton | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-workday-workday-JR-0111102?s=gh-visa-sponsored-jobs-2027) |
 | **RELX** | ReactJS  Java API Software Engineer | Philadelphia | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-relx-relx-R110947?s=gh-visa-sponsored-jobs-2027) |
 | **ASML** | Internship-EUV Software Engineer | San Diego, CA, USA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359439?s=gh-visa-sponsored-jobs-2027) |
@@ -144,7 +148,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Target** | Target Security Specialist | 250 Granite St,Ste 121... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-target-targetcareers-R0000482884?s=gh-visa-sponsored-jobs-2027) |
 | **Johnson Controls** | Commercial Security Account Sales Exec | Houston-Texas-United States of... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jci-jci-WD30287075?s=gh-visa-sponsored-jobs-2027) |
 | **Philips** | Ultrasound Systems Engineer | Bothell, Washington, United States | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-philips-jobs-and-careers-589262?s=gh-visa-sponsored-jobs-2027) |
-| **Salesforce** | Software Engineer | California - San Francisco | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR371805?s=gh-visa-sponsored-jobs-2027) |
 | **Micron Technology** | Liquid Chemical Systems Engineer – Operations & Maintenance | Boise, ID - Main Site | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-micron-external-JR119360?s=gh-visa-sponsored-jobs-2027) |
 | **Motorola Solutions** | Software Engineer Cybersecurity Services - 2027 Summer Internship | Missouri, US Offsite, More... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R70364?s=gh-visa-sponsored-jobs-2027) |
 | **Barry-Wehmiller** | Controls Software Engineer II | Flagstaff, AZ | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-barrywehmiller-bwcareers-R023798?s=gh-visa-sponsored-jobs-2027) |
@@ -162,9 +165,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Entrust** | Software Developer I | MN | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-entrust-entrustcareers-R004517?s=gh-visa-sponsored-jobs-2027) |
 | **Entrust** | Software Developer I | MN | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-entrust-entrustcareers-R004509?s=gh-visa-sponsored-jobs-2027) |
 | **Elevance Health** | Full Stack Developer | 4 Locations | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-elevancehealth-ant-JR214909?s=gh-visa-sponsored-jobs-2027) |
-| **Home Depot** | Cybersecurity Engineer   Operational Assurance Resiliency (Remote) | TEXAS - VIRTUAL - TX01 | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-homedepot-careerdepot-Req200517?s=gh-visa-sponsored-jobs-2027) |
-| **Snap** | Software Engineer, Specs Full Stack, Level 5 | Bellevue Washington | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-snapchat-snap-R0047769?s=gh-visa-sponsored-jobs-2027) |
-| **Snap** | Software Engineer, Specs Full Stack, Level 5 | Bellevue Washington | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-snapchat-snap-R0047767?s=gh-visa-sponsored-jobs-2027) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -199,8 +199,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Pure Storage** | SSD Qual Engineer - PCIe Validation | Santa Clara, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-purestorage-8473379?s=gh-visa-sponsored-jobs-2027) |
 | **Apple** | SoC Validation Engineer | Austin | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-200698582?s=gh-visa-sponsored-jobs-2027) |
 | **Apple** | SoC Validation Engineer | Austin | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-200698551?s=gh-visa-sponsored-jobs-2027) |
-| **Occidental Petroleum** | Electrical Engineer | Houston, Texas | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-oxy-corporate-JR111590?s=gh-visa-sponsored-jobs-2027) |
+| **HP Inc** | Electrical Hardware Design Engineer for HP Workstations | Fort Collins, Colorado, United... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hp-externalcareersite-3170649?s=gh-visa-sponsored-jobs-2027) |
 | **NVIDIA** | Electrical Design Engineer, AI Factory Deployment | CA Santa Clara | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031357?s=gh-visa-sponsored-jobs-2027) |
+| **Occidental Petroleum** | Electrical Engineer | Houston, Texas | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-oxy-corporate-JR111590?s=gh-visa-sponsored-jobs-2027) |
 | **Broadcom** | Hardware Engineer | USA-CA Irvine Alton Parkway Bldg 2 | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-broadcom-external-career-R028218?s=gh-visa-sponsored-jobs-2027) |
 | **ASML** | Electrical Engineer | Wilton, CT, USA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00354532?s=gh-visa-sponsored-jobs-2027) |
 | **ASML** | Electrical Engineer | Wilton, CT, USA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359065?s=gh-visa-sponsored-jobs-2027) |
@@ -210,7 +211,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Boeing** | Associate Software Test Engineer | USA - Kent, WA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026531709?s=gh-visa-sponsored-jobs-2027) |
 | **CACI** | RF Test Engineer | Windsor Mill, MD, US | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-334177?s=gh-visa-sponsored-jobs-2027) |
 | **BorgWarner** | Systems HIL Test Engineer | Arden - North Carolina - USA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-borgwarner-borgwarner-careers-R2026-4458?s=gh-visa-sponsored-jobs-2027) |
-| **HP Inc** | Electrical Hardware Design Engineer for HP Workstations | Fort Collins, Colorado, United... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hp-externalcareersite-3170649?s=gh-visa-sponsored-jobs-2027) |
 | **Applied Materials** | Electrical Engineer IV | Kalispell,MT | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-amat-external-R2635193?s=gh-visa-sponsored-jobs-2027) |
 | **JLL** | Electrical Program Coordinator | Mountain View, CA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jll-jllcareers-REQ539025?s=gh-visa-sponsored-jobs-2027) |
 | **Leidos** | Integration and Test Engineer | Huntsville, AL | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00198431?s=gh-visa-sponsored-jobs-2027) |
@@ -247,7 +247,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **SpaceX** | Electromagnetic Effects Test Engineer (Space Environments) | Bastrop, TX | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-spacex-8967789002?s=gh-visa-sponsored-jobs-2027) |
 | **Microsoft** | Hardware Engineer | United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/microsoft-200070330?s=gh-visa-sponsored-jobs-2027) |
 | **Broadcom** | ASIC Package Design Engineer | CA San Jose Innovation Drive | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-broadcom-external-career-R027439?s=gh-visa-sponsored-jobs-2027) |
-| **ASML** | Internship - Electrical Engineer | Wilton, CT, USA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00357000?s=gh-visa-sponsored-jobs-2027) |
+| **ASML** | Internship- Co-Op: Test and Measurement Facilities (Electrical Engineer) | San Diego, CA, USA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00357421?s=gh-visa-sponsored-jobs-2027) |
 | **KLA** | Electrical Design Engineer (Board Design/Analog) | Milpitas, CA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kla-search-2635639?s=gh-visa-sponsored-jobs-2027) |
 | **Motorola Solutions** | Associate Software Test Engineer | Los Angeles, CA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71590?s=gh-visa-sponsored-jobs-2027) |
 | **Motorola Solutions** | Test Engineering Summer Internship 2027 | Greater Chicago Area | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71140?s=gh-visa-sponsored-jobs-2027) |
@@ -298,10 +298,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Vapi** | Machine Learning Engineer | San Francisco | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-vapi-1bbff9a1-31a0-49cf-b65a-12dd6158f7c1?s=gh-visa-sponsored-jobs-2027) |
 | **AbbVie** | Associate Data Scientist II- Bioinformatics | Cambridge, MA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-AbbVie-3743990017403526?s=gh-visa-sponsored-jobs-2027) |
 | **Baseten** | Analytics Engineer - GTM | San Francisco | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-baseten-ee81ef97-b9b6-480c-ab01-4952150b264e?s=gh-visa-sponsored-jobs-2027) |
+| **Salesforce** | Research Scientist - Salesforce AI Research | California Palo Alto | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR365307?s=gh-visa-sponsored-jobs-2027) |
 | **CVS Health** | Data Scientist | NY - New York | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1126578?s=gh-visa-sponsored-jobs-2027) |
 | **CVS Health** | Medicare Business Analytics Corporate Internship – Summer 2027 (Undergraduate) | CT - Hartford | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1052378?s=gh-visa-sponsored-jobs-2027) |
 | **Genentech** | Machine Learning Engineer, Agentic Science/Generative Models, AI for Biology & Translation | South San Francisco | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-132158?s=gh-visa-sponsored-jobs-2027) |
-| **Salesforce** | Research Scientist - Salesforce AI Research | California Palo Alto | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR365307?s=gh-visa-sponsored-jobs-2027) |
 | **Barry-Wehmiller** | Marketing Analytics Intern | Green Bay, WI | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-barrywehmiller-bwcareers-R023447?s=gh-visa-sponsored-jobs-2027) |
 | **Caterpillar** | Business Analytics Manager | Mossville, Illinois | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000406381?s=gh-visa-sponsored-jobs-2027) |
 | **Bose** | Audio Machine Learning Research Intern   Summer 2027 | US, MA - Framingham | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boseallaboutme-bose-careers-R29455?s=gh-visa-sponsored-jobs-2027) |
@@ -310,7 +310,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Freddie Mac** | Credit Risk Data Analyst Professional | McLean, VA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-freddiemac-external-JR17693?s=gh-visa-sponsored-jobs-2027) |
 | **Johnson & Johnson** | Data Analyst, CX Insights | Jacksonville, Florida, United... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jj-jj-R-112054?s=gh-visa-sponsored-jobs-2027) |
 | **Leidos** | Data Scientist | Fort Meade, MD | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00191935?s=gh-visa-sponsored-jobs-2027) |
-| **Leidos** | Data Scientist | Springfield, VA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00186287?s=gh-visa-sponsored-jobs-2027) |
 | **Booz Allen Hamilton** | Data Scientist Technical Team Lead | Chantilly, VA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0254975?s=gh-visa-sponsored-jobs-2027) |
 | **Guidehouse** | Cleared Data Scientist - Managing Consultant | VA Arlington | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-guidehouse-external-46189?s=gh-visa-sponsored-jobs-2027) |
 | **Guidehouse** | Team Lead - Law Enforcement Analytics | VA, Arlington | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-guidehouse-external-46544?s=gh-visa-sponsored-jobs-2027) |
@@ -340,6 +339,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **LabCorp** | RCM Data Analyst I - Hybrid | Burlington NC | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-labcorp-external-2639189?s=gh-visa-sponsored-jobs-2027) |
 | **Parsons** | Data Scientist | MD, Annapolis Junction, R189342 | First seen 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R189342?s=gh-visa-sponsored-jobs-2027) |
 | **Snowflake** | Internal Audit Data Analyst | CA-Menlo Park | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-snowflake-5e632192-8da3-41e6-b024-c1940e4a4010?s=gh-visa-sponsored-jobs-2027) |
+| **HP Inc** | Data Scientist | Vancouver, Washington, United... | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hp-externalcareersite-3166863?s=gh-visa-sponsored-jobs-2027) |
 | **Magna** | Industrial Data Scientist & AI Engineer (m/w/d) | Meerane, DE | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-magna-magna-R00272718?s=gh-visa-sponsored-jobs-2027) |
 | **Johnson Controls** | Associate AI / Machine Learning Engineer | New Freedom-Pennsylvania-United... | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jci-jci-WD30286807?s=gh-visa-sponsored-jobs-2027) |
 | **Vanguard** | Junior Investment Data Analyst | Scottsdale, AZ | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-vanguard-vanguard-external-183945?s=gh-visa-sponsored-jobs-2027) |
@@ -359,7 +359,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Booz Allen Hamilton** | Signals Data Analyst, Mid | Dayton, OH | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0255088?s=gh-visa-sponsored-jobs-2027) |
 | **Danaher** | Research Scientist II | Boulder, Colorado, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-danaher-danaherjobs-R1324195?s=gh-visa-sponsored-jobs-2027) |
 | **KeyBank** | Quant Analytics Associate - Market Risk | Cleveland, OH | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-keybank-external-career-site-R-42718?s=gh-visa-sponsored-jobs-2027) |
-| **HP Inc** | Data Scientist | Vancouver, Washington, United... | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hp-externalcareersite-3166863?s=gh-visa-sponsored-jobs-2027) |
 | **Visa** | Visa Consulting & Analytics (Customer Experience Practice), MBA Intern - Summer 2027 | Atlanta, GA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-visa-visa-REF091625W?s=gh-visa-sponsored-jobs-2027) |
 | **Highmark Health** | Data Scientist | Pittsburgh PA, 15222, PAP, Penn... | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-highmarkhealth-highmark-J292345?s=gh-visa-sponsored-jobs-2027) |
 | **Intel** | AI Applied Research Scientist | US, Oregon, Hillsboro | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-intel-external-JR0289877?s=gh-visa-sponsored-jobs-2027) |
@@ -387,6 +386,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Cigna** | Strategy & Analytics Advisor, C&CE - Evernorth - Remote | United States Work at Home | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cigna-cignacareers-26015004?s=gh-visa-sponsored-jobs-2027) |
 | **TD Bank** | Technical Product Owner (Layer 6) - AI & Machine Learning Solutions | New York, New York | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-td-td-bank-careers-R_1517682?s=gh-visa-sponsored-jobs-2027) |
 | **Becton Dickinson** | Data Analyst Supply Chain Planning | USA NJ - Franklin Lakes | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bdx-external-career-site-usa-R-561811?s=gh-visa-sponsored-jobs-2027) |
+| **KLA** | Installation OpEx Intern - Systems Modernization & AI Analytics | Ann Arbor, MI | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kla-search-2643745?s=gh-visa-sponsored-jobs-2027) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -398,16 +398,16 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
+| **Kohl's** | Early Talent - 2027 - E-Fulfillment Centers - Leadership Management Internship | Plainfield, Indiana | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-kohl-s-R508039?s=gh-visa-sponsored-jobs-2027) |
 | **AutoZone** | Retail Sales Associate – Part Time | Wadesboro, NC, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-188145?s=gh-visa-sponsored-jobs-2027) |
 | **AutoZone** | Retail Sales Associate – Part Time | Kannapolis, NC, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-188148?s=gh-visa-sponsored-jobs-2027) |
-| **Kohl's** | Early Talent - 2027 - E-Fulfillment Centers - Leadership Management Internship | Plainfield, Indiana | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-kohl-s-R508039?s=gh-visa-sponsored-jobs-2027) |
 | **TJX** | Temporary Retail Merchandise Associate | Danbury, Connecticut | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-tjx-REQ181211?s=gh-visa-sponsored-jobs-2027) |
 | **TJX** | NOW HIRING PART TIME  RETAIL MERCHANDISE  ASSOCIATE | Flint Township, Michigan | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-tjx-REQ156700?s=gh-visa-sponsored-jobs-2027) |
 | **TJX** | RETAIL MERCHANDISING ASSOCIATE | Wilmington, Delaware | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-tjx-REQ167122?s=gh-visa-sponsored-jobs-2027) |
-| **Wells Fargo** | Personal Banker Allaire Branch | WALL TOWNSHIP, NJ | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-589314?s=gh-visa-sponsored-jobs-2027) |
 | **Lowe's** | Part Time - Fulfillment Associate - Flexible | Midlothian, TX 3527 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02730039?s=gh-visa-sponsored-jobs-2027) |
 | **Lowe's** | Part Time - Fulfillment Associate - Flexible | Stuart, FL 1109 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02730038?s=gh-visa-sponsored-jobs-2027) |
 | **Lowe's** | Full Time - Sales Associate - Paint - Closing | Alcoa, TN (Blount County) 0638 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02730027?s=gh-visa-sponsored-jobs-2027) |
+| **Wells Fargo** | Personal Banker Allaire Branch | WALL TOWNSHIP, NJ | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-589314?s=gh-visa-sponsored-jobs-2027) |
 | **Home Depot** | Merchandising Assistant Store Manager, in Training | DEL RIO STORE | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-homedepot-careerdepot-Req201215?s=gh-visa-sponsored-jobs-2027) |
 | **Wells Fargo** | Personal Banker Yuma Main | YUMA, AZ | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-591442?s=gh-visa-sponsored-jobs-2027) |
 | **Wells Fargo** | Teller Part Time Rapid City Main | RAPID CITY, SD | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-592333?s=gh-visa-sponsored-jobs-2027) |
@@ -466,6 +466,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Toyota Research Institute** | Human-Centered AI Research Intern, Human Computer Interaction | Los Altos, CA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/lever-tri-84e8a9b2-9835-4e89-ab1a-f7915341237e?s=gh-visa-sponsored-jobs-2027) |
 | **Wellmark, Inc.** | Platform Engineer - AI Driven Engineering | Des Moines, IA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-WellmarkInc-744000166655819?s=gh-visa-sponsored-jobs-2027) |
 | **KBR** | Maintenance Activity Planner | Basra, Al Başrah, Iraq | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kbr-kbr-careers-R2132401?s=gh-visa-sponsored-jobs-2027) |
+| **Tyson Foods** | Maintenance Generalist All Shift-54th st- Enid (OK) | 54th St Enid Plant - Enid, Oklahoma | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0500561?s=gh-visa-sponsored-jobs-2027) |
+| **Tyson Foods** | Maintenance Utility Labor (All Shifts) New Holland F/P | New Holland F/P Plant - New... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0501902?s=gh-visa-sponsored-jobs-2027) |
+| **Tyson Foods** | Maintenance Generalist MG01-MG08, 2nd Shift (Nights) Full-Time, Cullman Blend Mill | Cullman Blend Mill - Cullman,... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0501875?s=gh-visa-sponsored-jobs-2027) |
 | **Fresenius Medical Care** | Patient Care Technician- PCT- Training Provided | DE001 Brandywine_Wilmington -... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-freseniusmedicalcare-fme-R0280853?s=gh-visa-sponsored-jobs-2027) |
 | **Fresenius Medical Care** | Patient Care Technician- PCT- Training Provided | Norristown, PA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-freseniusmedicalcare-fme-R0280219?s=gh-visa-sponsored-jobs-2027) |
 | **Magna** | Maintenance Technician - 2nd Shift (3 PM - 11:30 PM) | Duncan, South Carolina, US | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-magna-magna-R00263186?s=gh-visa-sponsored-jobs-2027) |
@@ -495,9 +498,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **BMO** | Retail Relationship Banker | Crystal Lake, IL, USA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bmo-external-R260033705?s=gh-visa-sponsored-jobs-2027) |
 | **BMO** | Retail Relationship Banker | Thornton, CO, USA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bmo-external-R260033925?s=gh-visa-sponsored-jobs-2027) |
 | **Booz Allen Hamilton** | AI Engineer | McLean, VA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0255170?s=gh-visa-sponsored-jobs-2027) |
-| **Booz Allen Hamilton** | AI Engineer | McLean, VA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0255166?s=gh-visa-sponsored-jobs-2027) |
-| **Motorola Solutions** | Business Development Engineer (BDE), US Air Force | California Southern Remote... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R70171?s=gh-visa-sponsored-jobs-2027) |
-| **Guidehouse** | Air Force Cost Estimator (Remote) | OH Beavercreek | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-guidehouse-external-47151?s=gh-visa-sponsored-jobs-2027) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -547,6 +547,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Intuitive** | Field Service Engineer 2 - 2nd Shift | New York, NY | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Intuitive-744000166697549?s=gh-visa-sponsored-jobs-2027) |
 | **Mariana Minerals** | Autonomous Operations Controller | Moab, UT | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-marianaminerals-352012e1-c57b-4edb-bedc-7430bc06b9b2?s=gh-visa-sponsored-jobs-2027) |
 | **Parsons** | Mission Support Specialist | DC, Washington, R183005 | First seen 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R183005?s=gh-visa-sponsored-jobs-2027) |
+| **Tyson Foods** | Fleet Operations - Year Round Intern | Springdale, AR Terminal | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0500860?s=gh-visa-sponsored-jobs-2027) |
 | **Danaher** | Field Service Engineer - Territory: Fort Myers-Sarasota, FL | Fort Myers, Florida, United States | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-danaher-danaherjobs-R1318861?s=gh-visa-sponsored-jobs-2027) |
 | **Danaher** | Field Service Engineer, Chantilly VA | Chantilly, Virginia, United States | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-danaher-danaherjobs-R1320198?s=gh-visa-sponsored-jobs-2027) |
 | **Magna** | Material Handler - Line Support - B & C Shift | Liberty, Missouri, US | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-magna-magna-R00273455?s=gh-visa-sponsored-jobs-2027) |
@@ -590,7 +591,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **PNC Financial Services** | Underwriter I - Operations - Indirect Auto | Home Location AZ AZH01 | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pnc-external-R229706?s=gh-visa-sponsored-jobs-2027) |
 | **JLL** | Building Operations, Facilities Services | North Brunswick, NJ | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jll-jllcareers-REQ550734?s=gh-visa-sponsored-jobs-2027) |
 | **Booz Allen Hamilton** | Business Operations Specialist | Chantilly, VA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0255116?s=gh-visa-sponsored-jobs-2027) |
-| **Tyson Foods** | Fleet Operations - Year Round Intern | Springdale, AR Terminal | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0500860?s=gh-visa-sponsored-jobs-2027) |
 | **GE Healthcare** | Field Service Engineer Apprentice | Indianapolis IN US 1 | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-gehc-gehc-externalsite-R4051052?s=gh-visa-sponsored-jobs-2027) |
 | **GDIT** | BETSS-C Field Service Technician/Engineer | International | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ233674?s=gh-visa-sponsored-jobs-2027) |
 | **GDIT** | BETSS-C IBD-SS Field Service Technician/Engineer | International | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ233672?s=gh-visa-sponsored-jobs-2027) |
@@ -620,12 +620,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
+| **Tyson Foods** | 1st Shift - EMBREX Machine Opr HY05 - River Valley Hatchery | River Valley Hatchery -... | 7m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0501569?s=gh-visa-sponsored-jobs-2027) |
 | **Apple** | US - Specialist | United States | 18m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-visa-sponsored-jobs-2027) |
-| **Target** | Assets Protection Specialist | Glen Burnie, MD | 20m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-target-targetcareers-R0000483547?s=gh-visa-sponsored-jobs-2027) |
+| **Target** | Assets Protection Specialist | Glen Burnie, MD | 26m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-target-targetcareers-R0000483547?s=gh-visa-sponsored-jobs-2027) |
 | **Brown & Brown Insurance** | Employee Benefits Producer | Denver, CO, USA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000002863?s=gh-visa-sponsored-jobs-2027) |
 | **Brown & Brown Insurance** | Associate Producer | Milwaukee, WI, USA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000003835?s=gh-visa-sponsored-jobs-2027) |
 | **Brown & Brown Insurance** | Commercial Insurance Producer | Milwaukee, WI | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000003836?s=gh-visa-sponsored-jobs-2027) |
-| **Tyson Foods** | 1st Shift - EMBREX Machine Opr HY05 - River Valley Hatchery | River Valley Hatchery -... | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0501569?s=gh-visa-sponsored-jobs-2027) |
 | **GDIT** | M365 Tenant Automation Engineer (Secret Clearance) | VA Chantilly | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ233848?s=gh-visa-sponsored-jobs-2027) |
 | **GDIT** | MTC-K Systems Administrator (IMO/C4ISR) - SECRET Clearance required | International | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ233418?s=gh-visa-sponsored-jobs-2027) |
 | **GDIT** | Machinist | USA CT Pawcatuck | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ233847?s=gh-visa-sponsored-jobs-2027) |
@@ -654,17 +654,19 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **UPS** | Carwasher | Vineland, New Jersey | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ups-1c84dd29-3b99-4247-b8a9-da713ece75b4?s=gh-visa-sponsored-jobs-2027) |
 | **Alarm.com** | Device Engineer II | Liberty Lake, Washington | 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-alarmcom-8984552002?s=gh-visa-sponsored-jobs-2027) |
 | **Olsson** | Survey Party Chief | North Kansas City, MO | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-olsson-5509539008?s=gh-visa-sponsored-jobs-2027) |
+| **Tyson Foods** | Cobb - 1st Shift Processing | Wadesboro Hatchery / Transp -... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0501765?s=gh-visa-sponsored-jobs-2027) |
+| **CVS Health** | Store Associate | IN - Edinburgh | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1130379?s=gh-visa-sponsored-jobs-2027) |
+| **Santander** | Transaction Management Associate | Miami | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-santander-santandercareers-Req1641964?s=gh-visa-sponsored-jobs-2027) |
+| **Lowe's** | Full Time - Back End Clerk - Day | North Charleston, SC 0497 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02727470?s=gh-visa-sponsored-jobs-2027) |
+| **Lowe's** | Full Time - Cashier - Day | Roeland Park, KS 2588 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02730041?s=gh-visa-sponsored-jobs-2027) |
+| **Lowe's** | Full Time - Cashier - Day | Roeland Park, KS 2588 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02730040?s=gh-visa-sponsored-jobs-2027) |
 | **Fresenius Medical Care** | Biomedical Technician | West Valley City, UT | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-freseniusmedicalcare-fme-R0271617?s=gh-visa-sponsored-jobs-2027) |
 | **Fresenius Medical Care** | Patient Care Technician - PCT | Chicago, IL | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-freseniusmedicalcare-fme-R0269113?s=gh-visa-sponsored-jobs-2027) |
 | **Fresenius Medical Care** | Acute Inpatient Registered Nurse - RN - Dialysis | Honolulu, HI | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-freseniusmedicalcare-fme-R0279665?s=gh-visa-sponsored-jobs-2027) |
-| **CVS Health** | Store Associate | IN - Edinburgh | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1130379?s=gh-visa-sponsored-jobs-2027) |
 | **Wells Fargo** | Roving Personal Banker Northern Middlesex District | CARTERET, NJ | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-591333?s=gh-visa-sponsored-jobs-2027) |
 | **Wells Fargo** | Roving Personal Banker Northern Middlesex District | WOODBRIDGE, NJ | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-591359?s=gh-visa-sponsored-jobs-2027) |
 | **Wells Fargo** | Personal Banker Neptune Community Branch | NEPTUNE, NJ | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-589152?s=gh-visa-sponsored-jobs-2027) |
 | **Cardinal Health** | Warehouse Associate, 2nd Shift | Swedesboro, NJ | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cardinalhealth-ext-20192583?s=gh-visa-sponsored-jobs-2027) |
-| **Lowe's** | Full Time - Back End Clerk - Day | North Charleston, SC 0497 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02727470?s=gh-visa-sponsored-jobs-2027) |
-| **Lowe's** | Full Time - Cashier - Day | Roeland Park, KS 2588 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02730041?s=gh-visa-sponsored-jobs-2027) |
-| **Lowe's** | Full Time - Cashier - Day | Roeland Park, KS 2588 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02730040?s=gh-visa-sponsored-jobs-2027) |
 | **Target** | Seasonal Full Time Hourly Warehouse Worker Openings (T9275) | Joliet, IL | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-target-targetcareers-R0000482731?s=gh-visa-sponsored-jobs-2027) |
 | **Johnson Controls** | Team Lead - Shipping  2nd Shift | Largo-Florida-United States of... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jci-jci-WD30287832?s=gh-visa-sponsored-jobs-2027) |
 | **Thermo Fisher Scientific** | FSP Contract Specialist | Remote, North Carolina, USA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-thermofisher-thermofishercareers-R-01378744?s=gh-visa-sponsored-jobs-2027) |
@@ -687,8 +689,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **KeyBank** | Part-Time Teller | Old Saybrook, CT | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-keybank-external-career-site-R-43808?s=gh-visa-sponsored-jobs-2027) |
 | **KeyBank** | Teller | Old Saybrook, CT | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-keybank-external-career-site-R-43811?s=gh-visa-sponsored-jobs-2027) |
 | **ABB** | Robotics Applications Engineer | USA, OR, Clackamas | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00043436?s=gh-visa-sponsored-jobs-2027) |
-| **Santander** | Transaction Management Associate | Miami | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-santander-santandercareers-Req1641964?s=gh-visa-sponsored-jobs-2027) |
-| **Tyson Foods** | Cobb - 1st Shift Processing | Wadesboro Hatchery / Transp -... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0501765?s=gh-visa-sponsored-jobs-2027) |
 | **Salesforce** | Social Media & Content Strategy Manager | Washington Seattle | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR370064?s=gh-visa-sponsored-jobs-2027) |
 | **GE Aerospace** | GE Aerospace Research - 2027 Internship:  Power Controls & Systems | Niskayuna | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-geaerospace-ge-externalsite-R5044534?s=gh-visa-sponsored-jobs-2027) |
 | **GE Aerospace** | GE Aerospace Research - 2027 Internship:  Electric Machines and Systems | Niskayuna | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-geaerospace-ge-externalsite-R5044049?s=gh-visa-sponsored-jobs-2027) |
@@ -806,7 +806,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 52042 current opportunities from 597 companies**
+**🎯 52084 current opportunities from 597 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
