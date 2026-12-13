@@ -68,7 +68,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Cisco** | Security Engineer (Remote) 2032162 | Chicago Illinois US | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2032162?s=gh-visa-sponsored-jobs-2027) |
 | **Cisco** | Security Governance & Compliance Manager - Hybrid | Reston Virginia US | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2030710?s=gh-visa-sponsored-jobs-2027) |
 | **Cisco** | Security Governance & Compliance Manager - Remote | Reston Virginia US | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2030705?s=gh-visa-sponsored-jobs-2027) |
-| **Wellmark, Inc.** | Associate Enterprise Cloud Engineer (Open to hiring at the Enterprise Cloud Engineer 1 level) | Des Moines, IA | 19h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-WellmarkInc-744000166789739?s=gh-visa-sponsored-jobs-2027) |
+| **Wellmark, Inc.** | Associate Enterprise Cloud Engineer (Open to hiring at the Enterprise Cloud Engineer 1 level) | Des Moines, IA | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-WellmarkInc-744000166789739?s=gh-visa-sponsored-jobs-2027) |
 | **Twilio** | Software Engineer (L2) | Remote - US | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-twilio-8476924?s=gh-visa-sponsored-jobs-2027) |
 | **Caterpillar** | Autonomy Systems Engineering Specialist | East Peoria Illinois | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000398223?s=gh-visa-sponsored-jobs-2027) |
 | **TransUnion** | DevOps Engineer (Cloud & Hybrid Infrastructure) | Chicago Illinois | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-transunion-transunion-19043198?s=gh-visa-sponsored-jobs-2027) |
@@ -287,7 +287,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Amazon.com Services LLC** | Data Scientist, Central Data Engineering and Analytics, NA Stores | Seattle, WA | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amazon-c3553f20-97d6-437f-b3ce-3308500e3a63?s=gh-visa-sponsored-jobs-2027) |
+| **Amazon.com Services LLC** | Data Scientist, Central Data Engineering and Analytics, NA Stores | Seattle, WA | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amazon-c3553f20-97d6-437f-b3ce-3308500e3a63?s=gh-visa-sponsored-jobs-2027) |
 | **Twilio** | Machine Learning Engineer L3 | Remote - US | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-twilio-8476926?s=gh-visa-sponsored-jobs-2027) |
 | **Twilio** | Machine Learning Engineer L2 | Remote - US | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-twilio-8476922?s=gh-visa-sponsored-jobs-2027) |
 | **Salesforce** | Data Scientist - MTS | Washington Bellevue | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR368953?s=gh-visa-sponsored-jobs-2027) |
@@ -398,12 +398,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Kohl's** | Early Talent - 2027 - E-Fulfillment Centers - Leadership Management Internship | Plainfield, Indiana | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-kohl-s-R508039?s=gh-visa-sponsored-jobs-2027) |
-| **AutoZone** | Retail Sales Associate – Part Time | Wadesboro, NC, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-188145?s=gh-visa-sponsored-jobs-2027) |
-| **AutoZone** | Retail Sales Associate – Part Time | Kannapolis, NC, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-188148?s=gh-visa-sponsored-jobs-2027) |
-| **TJX** | Temporary Retail Merchandise Associate | Danbury, Connecticut | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-tjx-REQ181211?s=gh-visa-sponsored-jobs-2027) |
-| **TJX** | NOW HIRING PART TIME  RETAIL MERCHANDISE  ASSOCIATE | Flint Township, Michigan | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-tjx-REQ156700?s=gh-visa-sponsored-jobs-2027) |
-| **TJX** | RETAIL MERCHANDISING ASSOCIATE | Wilmington, Delaware | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-tjx-REQ167122?s=gh-visa-sponsored-jobs-2027) |
+| **Kohl's** | Early Talent - 2027 - E-Fulfillment Centers - Leadership Management Internship | Plainfield, Indiana | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-kohl-s-R508039?s=gh-visa-sponsored-jobs-2027) |
+| **AutoZone** | Retail Sales Associate – Part Time | Wadesboro, NC, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-188145?s=gh-visa-sponsored-jobs-2027) |
+| **AutoZone** | Retail Sales Associate – Part Time | Kannapolis, NC, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-188148?s=gh-visa-sponsored-jobs-2027) |
+| **TJX** | Temporary Retail Merchandise Associate | Danbury, Connecticut | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-tjx-REQ181211?s=gh-visa-sponsored-jobs-2027) |
+| **TJX** | NOW HIRING PART TIME  RETAIL MERCHANDISE  ASSOCIATE | Flint Township, Michigan | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-tjx-REQ156700?s=gh-visa-sponsored-jobs-2027) |
+| **TJX** | RETAIL MERCHANDISING ASSOCIATE | Wilmington, Delaware | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-tjx-REQ167122?s=gh-visa-sponsored-jobs-2027) |
 | **Lowe's** | Part Time - Fulfillment Associate - Flexible | Midlothian, TX 3527 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02730039?s=gh-visa-sponsored-jobs-2027) |
 | **Lowe's** | Part Time - Fulfillment Associate - Flexible | Stuart, FL 1109 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02730038?s=gh-visa-sponsored-jobs-2027) |
 | **Lowe's** | Full Time - Sales Associate - Paint - Closing | Alcoa, TN (Blount County) 0638 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02730027?s=gh-visa-sponsored-jobs-2027) |
@@ -620,9 +620,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Tyson Foods** | 1st Shift - EMBREX Machine Opr HY05 - River Valley Hatchery | River Valley Hatchery -... | 7m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0501569?s=gh-visa-sponsored-jobs-2027) |
-| **Apple** | US - Specialist | United States | 18m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-visa-sponsored-jobs-2027) |
-| **Target** | Assets Protection Specialist | Glen Burnie, MD | 26m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-target-targetcareers-R0000483547?s=gh-visa-sponsored-jobs-2027) |
+| **Tyson Foods** | 1st Shift - EMBREX Machine Opr HY05 - River Valley Hatchery | River Valley Hatchery -... | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0501569?s=gh-visa-sponsored-jobs-2027) |
+| **Apple** | US - Specialist | United States | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-visa-sponsored-jobs-2027) |
+| **Target** | Assets Protection Specialist | Glen Burnie, MD | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-target-targetcareers-R0000483547?s=gh-visa-sponsored-jobs-2027) |
 | **Brown & Brown Insurance** | Employee Benefits Producer | Denver, CO, USA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000002863?s=gh-visa-sponsored-jobs-2027) |
 | **Brown & Brown Insurance** | Associate Producer | Milwaukee, WI, USA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000003835?s=gh-visa-sponsored-jobs-2027) |
 | **Brown & Brown Insurance** | Commercial Insurance Producer | Milwaukee, WI | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000003836?s=gh-visa-sponsored-jobs-2027) |
@@ -632,22 +632,22 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Target** | Warehouse Worker - Food Distribution Center (T3712) | Sacramento, CA | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-target-targetcareers-R0000482704?s=gh-visa-sponsored-jobs-2027) |
 | **TikTok** | Recruiting Coordinator - Data AMS - San Jose (Third-Party Associate) | San Jose, California | First seen 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/tiktok-7717479105353763077?s=gh-visa-sponsored-jobs-2027) |
 | **TikTok** | Recruiting Coordinator - Data AMS - Seattle (Third-Party Associate) | Seattle, Washington | First seen 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/tiktok-7717478658766653701?s=gh-visa-sponsored-jobs-2027) |
-| **AutoZone** | Part Sales Manager – Full Time | Lompoc, CA, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-188146?s=gh-visa-sponsored-jobs-2027) |
-| **AutoZone** | Hub Driver | Morro Bay, CA, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-188147?s=gh-visa-sponsored-jobs-2027) |
-| **AutoZone** | Part Sales Manager – Full Time | San Pablo, CA, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-188149?s=gh-visa-sponsored-jobs-2027) |
-| **TJX** | Sales Associate | Alpharetta, Georgia | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-tjx-REQ179843?s=gh-visa-sponsored-jobs-2027) |
-| **TJX** | Backroom Processor | Jacksonville, Florida | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-tjx-REQ180936?s=gh-visa-sponsored-jobs-2027) |
-| **Ascension** | Family Medicine Physician | Wichita, KS | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-2026-453860?s=gh-visa-sponsored-jobs-2027) |
-| **Ascension** | Patient Care Technician | Kyle, TX | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-26451?s=gh-visa-sponsored-jobs-2027) |
-| **Ascension** | General Cardiologist | Brunswick, GA | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-1274648?s=gh-visa-sponsored-jobs-2027) |
-| **Hilton** | Cook I - Waldorf Astoria Monarch Beach Resort and Club | Dana Point, CA, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-hilton-230797?s=gh-visa-sponsored-jobs-2027) |
-| **Kroger** | Courtesy Clerk/Grocery Bagger | Medford, OR, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-248834?s=gh-visa-sponsored-jobs-2027) |
-| **Kroger** | PHARMACY/TECHNICIAN | Vancouver, WA, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-262270?s=gh-visa-sponsored-jobs-2027) |
-| **Kroger** | Online Grocery Pick-Up Clerk | Garden City, ID, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-262271?s=gh-visa-sponsored-jobs-2027) |
-| **TJX** | temp merchandise associate | East Point, Georgia | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-tjx-REQ178776?s=gh-visa-sponsored-jobs-2027) |
-| **Albertsons** | Meat Clerk | Santa Clara, CA, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-albertsons-803169?s=gh-visa-sponsored-jobs-2027) |
-| **Albertsons** | Overnight Stocker | Midland, TX, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-albertsons-803170?s=gh-visa-sponsored-jobs-2027) |
-| **Albertsons** | Deli Clerk | Saint Charles, IL, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-albertsons-803171?s=gh-visa-sponsored-jobs-2027) |
+| **AutoZone** | Part Sales Manager – Full Time | Lompoc, CA, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-188146?s=gh-visa-sponsored-jobs-2027) |
+| **AutoZone** | Hub Driver | Morro Bay, CA, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-188147?s=gh-visa-sponsored-jobs-2027) |
+| **AutoZone** | Part Sales Manager – Full Time | San Pablo, CA, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-188149?s=gh-visa-sponsored-jobs-2027) |
+| **TJX** | Sales Associate | Alpharetta, Georgia | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-tjx-REQ179843?s=gh-visa-sponsored-jobs-2027) |
+| **TJX** | Backroom Processor | Jacksonville, Florida | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-tjx-REQ180936?s=gh-visa-sponsored-jobs-2027) |
+| **Ascension** | Family Medicine Physician | Wichita, KS | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-2026-453860?s=gh-visa-sponsored-jobs-2027) |
+| **Ascension** | Patient Care Technician | Kyle, TX | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-26451?s=gh-visa-sponsored-jobs-2027) |
+| **Ascension** | General Cardiologist | Brunswick, GA | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-1274648?s=gh-visa-sponsored-jobs-2027) |
+| **Hilton** | Cook I - Waldorf Astoria Monarch Beach Resort and Club | Dana Point, CA, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-hilton-230797?s=gh-visa-sponsored-jobs-2027) |
+| **Kroger** | Courtesy Clerk/Grocery Bagger | Medford, OR, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-248834?s=gh-visa-sponsored-jobs-2027) |
+| **Kroger** | PHARMACY/TECHNICIAN | Vancouver, WA, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-262270?s=gh-visa-sponsored-jobs-2027) |
+| **Kroger** | Online Grocery Pick-Up Clerk | Garden City, ID, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-262271?s=gh-visa-sponsored-jobs-2027) |
+| **TJX** | temp merchandise associate | East Point, Georgia | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-tjx-REQ178776?s=gh-visa-sponsored-jobs-2027) |
+| **Albertsons** | Meat Clerk | Santa Clara, CA, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-albertsons-803169?s=gh-visa-sponsored-jobs-2027) |
+| **Albertsons** | Overnight Stocker | Midland, TX, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-albertsons-803170?s=gh-visa-sponsored-jobs-2027) |
+| **Albertsons** | Deli Clerk | Saint Charles, IL, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-albertsons-803171?s=gh-visa-sponsored-jobs-2027) |
 | **UPS** | Driver Helper | Robertsdale, Alabama | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ups-69d47609-e3a7-44e6-afac-fb950d8b5343?s=gh-visa-sponsored-jobs-2027) |
 | **UPS** | Driver Helper | Panama City, Florida | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ups-022be601-2d3e-4a7b-a261-8644267446d5?s=gh-visa-sponsored-jobs-2027) |
 | **Axon** | Executive Assistant | Washington, District of... | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-axon-8228555003?s=gh-visa-sponsored-jobs-2027) |
