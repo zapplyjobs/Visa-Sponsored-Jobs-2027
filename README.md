@@ -16,7 +16,7 @@
 <p align="center">🛂 Jobs at US companies that sponsor visas, with H-1B sponsorship track records and positive visa signals. The board refreshes automatically as new sponsors post.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Visa%20Sponsored%20Jobs-55099-3FB950?style=flat&logo=briefcase" height="30" alt="Visa Sponsored Jobs">
+  <img src="https://img.shields.io/badge/Visa%20Sponsored%20Jobs-55098-3FB950?style=flat&logo=briefcase" height="30" alt="Visa Sponsored Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML-6647-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
   <img src="https://img.shields.io/badge/Companies-607-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -65,7 +65,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Cisco** | Security Engineer | RTP North Carolina US | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Security-Engineer_2032901-1?utm_source=zapply) |
 | **Tesla** | Internship, Drive Systems Engineering, Fault Response (Summer 2027) | Palo Alto, CA, United States | First seen 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292191?utm_source=zapply) |
 | **Ascension** | Armed Security Officer | Austin, TX | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS28665EXTERNALENUS/Armed-Security-Officer?utm_source=zapply) |
 | **General Atomics** | Systems Engineer | Adelanto, California | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5229835&utm_source=zapply) |
@@ -165,6 +164,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Guidehouse** | Power Platform Developer | Remote | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---Remote-Any-location/Power-Platform-Developer_41231?utm_source=zapply) |
 | **Boeing** | Systems Engineer (Equipment Manager) | Richardson, TX | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Richardson-TX/Systems-Engineer--Equipment-Manager-_JR2026531212-1?utm_source=zapply) |
 | **Boeing** | Mid-Level Robotics Software Developer | Berkeley, MO | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Mid-Level-Robotics-Software-Developer_JR2026527640-1?utm_source=zapply) |
+| **Boeing** | Software Engineer (Associate or Experienced) | USA - Chantilly, VA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Chantilly-VA/Software-Engineer--Associate-or-Experienced-_JR2026525287-1?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -509,7 +509,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Full Time Hourly Warehouse Operations Hiring both Weekend and Overnight Shifts  (T0556) | Tifton, GA | 8m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4502-Union-Rd-TiftonGA-31794-8543/Full-Time-Hourly-Warehouse-Operations--T0556-_R0000482732?utm_source=zapply) |
+| **Target** | Full Time Hourly Warehouse Operations Hiring both Weekend and Overnight Shifts  (T0556) | Tifton, GA | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4502-Union-Rd-TiftonGA-31794-8543/Full-Time-Hourly-Warehouse-Operations--T0556-_R0000482732?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations Openings (T0580) | Madison, AL | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/6175-GREENBRIER-PKWY-NW-MadisonAL-35756-4431/Full-Time-Hourly-Warehouse-Operations-Openings--T0580-_R0000482698-1?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations Openings (T0594) | Lugoff, SC | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/22-Corporate-Drive-LugoffSC-29078-8767/Full-Time-Hourly-Warehouse-Operations-Openings--T0594-_R0000482725?utm_source=zapply) |
 | **Tesla** | Internship, Product Support Engineer, Service Engineering (Summer 2027) | PALO ALTO, CA, United States | First seen 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292388?utm_source=zapply) |
@@ -620,17 +620,17 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Conagra Brands** | Ammonia/Refrigeration Technician | Troy, Ohio | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://conagrabrands.wd1.myworkdayjobs.com/Careers_US/job/Troy-Ohio/Ammonia-Refrigeration-Technician_Req-040834?utm_source=zapply) |
-| **Highmark Health** | Graduate Nurse 7A Neurovascular Telemetry, Allegheny General | Pittsburgh PA, 15212 | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15212-320-E-N-Ave/Graduate-Nurse-7A-Neurovascular-Telemetry--Allegheny-General_J290744-1?utm_source=zapply) |
-| **Highmark Health** | Graduate Nurse Emergency, Allegheny General | Pittsburgh PA, 15212 | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15212-320-E-N-Ave/Graduate-Nurse-Emergency--Allegheny-General_J290630?utm_source=zapply) |
-| **Highmark Health** | RN - ICU (36 hours, Rotational) Canonsburg | Canonsburg PA, 15317 | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Canonsburg-PA-15317-100-Medical-Blvd/RN---ICU--36-hours--Rotational--Canonsburg_J292858?utm_source=zapply) |
-| **Brown & Brown Insurance** | Assistant Broker | Morristown, NJ, USA | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Morristown-NJ-USA/Assistant-Broker_R26_0000004222-1?utm_source=zapply) |
-| **Brown & Brown Insurance** | Collections Specialist | Garden City, NY, USA | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Garden-City-NY-USA/Collections-Specialist_R26_0000003967-1?utm_source=zapply) |
-| **Brown & Brown Insurance** | Employee Benefits Producer | Maitland, FL, USA | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Maitland-FL-USA/Employee-Benefits-Producer_R26_0000003335?utm_source=zapply) |
-| **CACI** | DevSecOps Engineer | Tampa FL US | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Tampa-FL-US/DevSecOps-Engineer_325176?utm_source=zapply) |
-| **Apple** | US - Specialist | United States | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
-| **Tyson Foods** | Cobb- Poultry Farm Crew Worker | Grand Meadow Farms - Spavinaw,... | 17m | [<img src="images/apply.png" width="100" alt="Apply">](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Grand-Meadow-Farms---Spavinaw-Oklahoma/Cobb--Poultry-Farm-Crew-Worker_R0503536-3?utm_source=zapply) |
-| **GDIT** | Linux Systems Administrator - Secret Clearance required | USA VA Arlington | 18m | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Arlington/Linux-Systems-Administrator---Secret-Clearance-required_RQ234395-1?utm_source=zapply) |
+| **Conagra Brands** | Ammonia/Refrigeration Technician | Troy, Ohio | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://conagrabrands.wd1.myworkdayjobs.com/Careers_US/job/Troy-Ohio/Ammonia-Refrigeration-Technician_Req-040834?utm_source=zapply) |
+| **Highmark Health** | Graduate Nurse 7A Neurovascular Telemetry, Allegheny General | Pittsburgh PA, 15212 | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15212-320-E-N-Ave/Graduate-Nurse-7A-Neurovascular-Telemetry--Allegheny-General_J290744-1?utm_source=zapply) |
+| **Highmark Health** | Graduate Nurse Emergency, Allegheny General | Pittsburgh PA, 15212 | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15212-320-E-N-Ave/Graduate-Nurse-Emergency--Allegheny-General_J290630?utm_source=zapply) |
+| **Highmark Health** | RN - ICU (36 hours, Rotational) Canonsburg | Canonsburg PA, 15317 | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Canonsburg-PA-15317-100-Medical-Blvd/RN---ICU--36-hours--Rotational--Canonsburg_J292858?utm_source=zapply) |
+| **Brown & Brown Insurance** | Assistant Broker | Morristown, NJ, USA | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Morristown-NJ-USA/Assistant-Broker_R26_0000004222-1?utm_source=zapply) |
+| **Brown & Brown Insurance** | Collections Specialist | Garden City, NY, USA | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Garden-City-NY-USA/Collections-Specialist_R26_0000003967-1?utm_source=zapply) |
+| **Brown & Brown Insurance** | Employee Benefits Producer | Maitland, FL, USA | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Maitland-FL-USA/Employee-Benefits-Producer_R26_0000003335?utm_source=zapply) |
+| **CACI** | DevSecOps Engineer | Tampa FL US | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Tampa-FL-US/DevSecOps-Engineer_325176?utm_source=zapply) |
+| **Apple** | US - Specialist | United States | 20m | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
+| **Tyson Foods** | Cobb- Poultry Farm Crew Worker | Grand Meadow Farms - Spavinaw,... | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Grand-Meadow-Farms---Spavinaw-Oklahoma/Cobb--Poultry-Farm-Crew-Worker_R0503536-3?utm_source=zapply) |
+| **GDIT** | Linux Systems Administrator - Secret Clearance required | USA VA Arlington | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Arlington/Linux-Systems-Administrator---Secret-Clearance-required_RQ234395-1?utm_source=zapply) |
 | **Walmart** | Summer 2027 Corporate Intern: Rewards, Loyalty and Engagement- Last Mile Delivery | (USA) Together | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--Platform-Stability---Defect-Prevention---Last-Mile-Delivery_R-2706199?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Exterior Services | (USA) IL STREAMWOOD 01420 WM SUPER | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-IL-STREAMWOOD-01420-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--Exterior-Services_R-2709682?utm_source=zapply) |
 | **Walmart** | Pharmacy Manager | (USA) AR LITTLE ROCK 05706 WM SUPER | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-AR-LITTLE-ROCK-05706-WM-SUPERCENTER/Pharmacy-Manager_R-2687191?utm_source=zapply) |
@@ -667,7 +667,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Shield AI** | Engineer I, Flight Test - New Grad - 6219 | San Diego, CA, US | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/shield/be1430ea-f612-4271-ae5b-29e653b043b6?utm_source=zapply) |
 | **Schweitzer Engineering Laboratories** | Program Coordinator - Legal | Washington - Pullman | First seen 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Program-Coordinator---Legal_2026-26449?utm_source=zapply) |
 | **Baseten** | Brand Designer | San Francisco | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/baseten/49ca4009-751f-456d-8506-16190e4b5ff7?utm_source=zapply) |
-| **Parsons** | Electrician Apprentice | GA, Kings Bay, R189895 | First seen 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---GA-Kings-Bay/Electrician-Apprentice_R189895?utm_source=zapply) |
+| **Parsons** | Electrician Apprentice | GA, Kings Bay, R189895 | First seen 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---GA-Kings-Bay/Electrician-Apprentice_R189895?utm_source=zapply) |
 | **Intel** | Assembly and Test Commodity Manager | US, Arizona, Phoenix | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Assembly-and-Test-Commodity-Manager_JR0290374?utm_source=zapply) |
 | **Intel** | Test Collateral Module - Module Engineer | US, Arizona, Phoenix | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Test-Collateral-Module---Module-Engineer_JR0290479?utm_source=zapply) |
 | **Intel** | Module Development Engineer MS - Intel Foundry | US, Oregon, Hillsboro | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Module-Development-Engineer-MS---Intel-Foundry_JR0290075?utm_source=zapply) |
@@ -806,7 +806,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 55099 current opportunities from 607 companies**
+**🎯 55098 current opportunities from 607 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
