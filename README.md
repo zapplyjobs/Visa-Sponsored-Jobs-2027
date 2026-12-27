@@ -16,7 +16,7 @@
 <p align="center">🛂 Jobs at US companies that sponsor visas, with H-1B sponsorship track records and positive visa signals. The board refreshes automatically as new sponsors post.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Visa%20Sponsored%20Jobs-37206-3FB950?style=flat&logo=briefcase" height="30" alt="Visa Sponsored Jobs">
+  <img src="https://img.shields.io/badge/Visa%20Sponsored%20Jobs-37197-3FB950?style=flat&logo=briefcase" height="30" alt="Visa Sponsored Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML-4574-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
   <img src="https://img.shields.io/badge/Companies-546-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -65,13 +65,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Guidehouse** | Full Stack Developer with Cloud and DevOps Experience | MD, Bethesda | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---MD-Bethesda/Full-Stack-Developer-with-Cloud-and-DevOps-Experience_39094?utm_source=zapply) |
-| **Guidehouse** | Full Stack Engineer | MD, Bethesda | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---MD-Bethesda/Full-Stack-Engineer_40373?utm_source=zapply) |
-| **Guidehouse** | Software Developers | VA, McLean | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Software-Developers_43164?utm_source=zapply) |
+| **Guidehouse** | Full Stack Developer with Cloud and DevOps Experience | MD, Bethesda | 30m | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---MD-Bethesda/Full-Stack-Developer-with-Cloud-and-DevOps-Experience_39094?utm_source=zapply) |
+| **Guidehouse** | Full Stack Engineer | MD, Bethesda | 30m | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---MD-Bethesda/Full-Stack-Engineer_40373?utm_source=zapply) |
+| **Guidehouse** | Software Developers | VA, McLean | 30m | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Software-Developers_43164?utm_source=zapply) |
 | **Cisco** | Information Security Engineer (Onsite) | RTP, North Carolina, US | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Information-Security-Engineer--Onsite-_2030060?utm_source=zapply) |
 | **Cisco** | Information Security Engineer (Onsite) | RTP, North Carolina, US | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Information-Security-Engineer--Onsite-_2030086?utm_source=zapply) |
 | **Microsoft** | Software Engineer II - XBOX | Redmond, Washington, United States | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557072549?utm_source=zapply) |
-| **Microsoft** | Software Engineer II, Minecraft | Redmond, Washington, United States | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557021741?utm_source=zapply) |
+| **Microsoft** | Software Engineer II, Minecraft | Redmond, Washington, United States | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557021741?utm_source=zapply) |
 | **Ascension** | Armed Security Officer | Luling, TX | 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS39848EXTERNALENUS/Armed-Security-Officer?utm_source=zapply) |
 | **Ascension** | Armed Security Officer | Austin, TX | 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS28665EXTERNALENUS/Armed-Security-Officer?utm_source=zapply) |
 | **Ascension** | Armed Security Officer | Nashville, TN | 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS38263EXTERNALENUS/Armed-Security-Officer?utm_source=zapply) |
@@ -398,7 +398,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Home Depot** | Specialty Assistant Store Manager in Training | CENTRAL ISLIP NY STORE | 43m | [<img src="images/apply.png" width="100" alt="Apply">](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/CENTRAL-ISLIP-NY-STORE---6955/Specialty-Assistant-Store-Manager-in-Training_Req201941?utm_source=zapply) |
+| **Home Depot** | Specialty Assistant Store Manager in Training | CENTRAL ISLIP NY STORE | 51m | [<img src="images/apply.png" width="100" alt="Apply">](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/CENTRAL-ISLIP-NY-STORE---6955/Specialty-Assistant-Store-Manager-in-Training_Req201941?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services General Maintenance | (USA) OH CINCINNATI 02250 WM SUPER | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-OH-CINCINNATI-02250-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services-General-Maintenance_R-2666514?utm_source=zapply) |
 | **Walmart** | (USA) Facilities Maintenance Manager, Licensed Master Plumber | (USA) KY LEXINGTON 02628 WM SUPER | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-KY-LEXINGTON-02628-WM-SUPERCENTER/XMLNAME--USA--Facilities-Maintenance-Manager--Licensed-Master-Plumber_R-2656307?utm_source=zapply) |
 | **Walmart** | (USA) Facilities Maintenance Manager, Licensed Mechanical Contractor | (USA) WV SOUTH CHARLESTON 02036... | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-WV-SOUTH-CHARLESTON-02036-WM-SUPERCENTER/XMLNAME--USA--Facilities-Maintenance-Manager--Licensed-Mechanical-Contractor_R-2655579-1?utm_source=zapply) |
@@ -432,7 +432,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Kroger** | DAIRY/CLERK | Northville, MI, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/265952?utm_source=zapply) |
 | **Hilton** | Utility Steward/Dishwasher - Hilton Boston Logan Airport | Boston, MA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/236186?utm_source=zapply) |
 | **Ascension** | Supply Chain Coordinator | Baltimore, MD | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS22603EXTERNALENUS/Supply-Chain-Coordinator?utm_source=zapply) |
-| **Parsons** | AI/ML Engineer - TS/SCI | VA, Arlington, R187858 | First seen 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---VA-Arlington/AI-ML-Engineer---TS-SCI_R187858?utm_source=zapply) |
+| **Parsons** | AI/ML Engineer - TS/SCI | VA, Arlington, R187858 | First seen 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---VA-Arlington/AI-ML-Engineer---TS-SCI_R187858?utm_source=zapply) |
 | **Merck & Co.** | Associate Scientist, Post Doc Fellow- AI/ML for Protein Design | USA - Massachusetts - Cambridge | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/Associate-Scientist--Post-Doc-Fellow--AI-ML-for-Protein-Design_R431889-1?utm_source=zapply) |
 | **LabCorp** | Clinical Laboratory Technologist Trainee – Histology | Shelton CT | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Shelton-CT/Clinical-Laboratory-Technologist-Trainee---Histology_2642746?utm_source=zapply) |
 | **Cisco** | Data Engineer- Supply Chain (Remote) | Portland Oregon US | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Portland-Oregon-US/Data-Engineer--Supply-Chain--Remote-_2032698?utm_source=zapply) |
@@ -509,8 +509,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **NCR Voyix** | Support Agent L1 - US Postal Support | MARYLAND VIRTUAL, USA | 3m | [<img src="images/apply.png" width="100" alt="Apply">](https://ncr.wd1.myworkdayjobs.com/ext_us/job/MARYLAND-VIRTUAL-USA/Support-Agent-L1---US-Postal-Support_R0159312?utm_source=zapply) |
-| **NCR Voyix** | Support Agent L1 - US Postal Support | MARYLAND VIRTUAL, USA | 3m | [<img src="images/apply.png" width="100" alt="Apply">](https://ncr.wd1.myworkdayjobs.com/ext_us/job/MARYLAND-VIRTUAL-USA/Support-Agent-L1---US-Postal-Support_R0159313?utm_source=zapply) |
+| **NCR Voyix** | Support Agent L1 - US Postal Support | MARYLAND VIRTUAL, USA | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://ncr.wd1.myworkdayjobs.com/ext_us/job/MARYLAND-VIRTUAL-USA/Support-Agent-L1---US-Postal-Support_R0159312?utm_source=zapply) |
+| **NCR Voyix** | Support Agent L1 - US Postal Support | MARYLAND VIRTUAL, USA | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://ncr.wd1.myworkdayjobs.com/ext_us/job/MARYLAND-VIRTUAL-USA/Support-Agent-L1---US-Postal-Support_R0159313?utm_source=zapply) |
 | **JLL** | Specialist, Data Center Operations | Colorado City, TX | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Colorado-City-TX/Specialist--Data-Center-Operations_REQ556835?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations  Hiring Overnight Shifts (T0551) | Fridley, MN | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1090-73rd-Ave-NE-FridleyMN-55432-3407/Full-Time-Hourly-Warehouse-Operations--Hiring-Overnight-Shifts--T0551-_R0000482716?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations Hiring both Weekend and Overnight Shifts  (T0556) | Tifton, GA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4502-Union-Rd-TiftonGA-31794-8543/Full-Time-Hourly-Warehouse-Operations--T0556-_R0000482732?utm_source=zapply) |
@@ -620,17 +620,17 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Jabil** | NPI Software / Hardware Test Development Engineer Manager | Austin, TX | 3m | [<img src="images/apply.png" width="100" alt="Apply">](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Austin-TX/Test-Development-Manager_J2472256?utm_source=zapply) |
-| **CVS Health** | Utilization Management  Nurse Consultant | OH - Work from hom | 4m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Work-from-hom/Utilization-Management--Nurse-Consultant_R1120992?utm_source=zapply) |
-| **Apple** | US - Specialist | United States | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
-| **Guidehouse** | Palantir Foundry Engineer I | TX San Antonio | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---TX-San-Antonio/Palantir-Foundry-Engineer-I_42897?utm_source=zapply) |
-| **Guidehouse** | Platform Engineer / DevSecOps Engineer | VA, McLean | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Platform-Engineer---DevSecOps-Engineer_42911?utm_source=zapply) |
-| **PNC Financial Services** | Personal Banker | AL - Pell City | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://pnc.wd5.myworkdayjobs.com/External/job/AL---Pell-City/Personal-Banker_R244715-1?utm_source=zapply) |
-| **Lowe's** | Full Time - Receiver/Stocker - Overnight | Kahului, HI 3279 | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Kahului-HI-3279/Full-Time---Receiver-Stocker---Overnight_JR-02736371?utm_source=zapply) |
-| **Brown & Brown Insurance** | Commercial Lines Producer | Phoenix, AZ, USA | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Phoenix-AZ-USA/Commercial-Lines-Producer_R26_0000001486?utm_source=zapply) |
-| **Brown & Brown Insurance** | Account Executive | Doral, FL, USA | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Doral-FL-USA/Account-Executive_R26_0000001321?utm_source=zapply) |
-| **Allstate** | Digital Product Manager (End User Compute) | Remote | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/Digital-Product-Manager--End-User-Compute-_R38220?utm_source=zapply) |
-| **TD Synnex** | Inventory Control Specialist | Suwanee, Georgia, United States | 43m | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Suwanee-Georgia-United-States/Inventory-Control-Specialist_R57244?utm_source=zapply) |
+| **Jabil** | NPI Software / Hardware Test Development Engineer Manager | Austin, TX | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Austin-TX/Test-Development-Manager_J2472256?utm_source=zapply) |
+| **CVS Health** | Utilization Management  Nurse Consultant | OH - Work from hom | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Work-from-hom/Utilization-Management--Nurse-Consultant_R1120992?utm_source=zapply) |
+| **Apple** | US - Specialist | United States | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
+| **Guidehouse** | Palantir Foundry Engineer I | TX San Antonio | 30m | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---TX-San-Antonio/Palantir-Foundry-Engineer-I_42897?utm_source=zapply) |
+| **Guidehouse** | Platform Engineer / DevSecOps Engineer | VA, McLean | 30m | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Platform-Engineer---DevSecOps-Engineer_42911?utm_source=zapply) |
+| **PNC Financial Services** | Personal Banker | AL - Pell City | 31m | [<img src="images/apply.png" width="100" alt="Apply">](https://pnc.wd5.myworkdayjobs.com/External/job/AL---Pell-City/Personal-Banker_R244715-1?utm_source=zapply) |
+| **Lowe's** | Full Time - Receiver/Stocker - Overnight | Kahului, HI 3279 | 31m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Kahului-HI-3279/Full-Time---Receiver-Stocker---Overnight_JR-02736371?utm_source=zapply) |
+| **Brown & Brown Insurance** | Commercial Lines Producer | Phoenix, AZ, USA | 31m | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Phoenix-AZ-USA/Commercial-Lines-Producer_R26_0000001486?utm_source=zapply) |
+| **Brown & Brown Insurance** | Account Executive | Doral, FL, USA | 31m | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Doral-FL-USA/Account-Executive_R26_0000001321?utm_source=zapply) |
+| **Allstate** | Digital Product Manager (End User Compute) | Remote | 31m | [<img src="images/apply.png" width="100" alt="Apply">](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/Digital-Product-Manager--End-User-Compute-_R38220?utm_source=zapply) |
+| **TD Synnex** | Inventory Control Specialist | Suwanee, Georgia, United States | 50m | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Suwanee-Georgia-United-States/Inventory-Control-Specialist_R57244?utm_source=zapply) |
 | **JLL** | Data Center Operator Technician | Spartanburg, SC | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Spartanburg-SC/Data-Center-Operator-Technician_REQ556361?utm_source=zapply) |
 | **Schweitzer Engineering Laboratories** | Designer I | Michigan Plymouth | First seen 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Michigan---Plymouth/Designer-I_2026-23425?utm_source=zapply) |
 | **ABB** | Material Handler | USA, MS, Senatobia | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-MS-Senatobia/Material-Handler_JR00057687?utm_source=zapply) |
@@ -717,7 +717,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **General Atomics** | Stress Engineer | Poway, California | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5226111&utm_source=zapply) |
 | **Hilton** | Massage Therapist (Part-Time) - Waldorf Astoria Chicago | Chicago, IL, United States | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/236641?utm_source=zapply) |
 | **UPS** | BUFORD PT PRELOAD SUPERVISOR-6 | BUFORD, Georgia | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26047432EXTERNALENGLOBAL/BUFORD-PT-PRELOAD-SUPERVISOR-6?utm_source=zapply) |
-| **Shield AI** | Engineer I, Flight Test - New Grad - 6219 | San Diego, CA, US | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/shield/be1430ea-f612-4271-ae5b-29e653b043b6?utm_source=zapply) |
+| **Shield AI** | Engineer I, Flight Test - New Grad - 6219 | San Diego, CA, US | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/shield/be1430ea-f612-4271-ae5b-29e653b043b6?utm_source=zapply) |
 | **TTM Technologies** | Production Operator 2nd shift | San Jose, CA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/San-Jose-CA/Production-Operator-2nd-shift_R19903?utm_source=zapply) |
 | **TTM Technologies** | Production Operator 3rd shift | San Jose, CA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/San-Jose-CA/Production-Operator-3rd-shift_R19902?utm_source=zapply) |
 
@@ -806,7 +806,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 37206 current opportunities from 546 companies**
+**🎯 37197 current opportunities from 546 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
